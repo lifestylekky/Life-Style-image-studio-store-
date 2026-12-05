@@ -1,0 +1,5 @@
+Life Style product image uploads
+2026-12-05T11:49:54.831Z [308023e3-7f6d-4509-8858-a2ab4df508e5] main | IMG_20261205_152111.jpg | github:products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp
+2026-12-05T11:49:54.831Z [f689469a-6d18-49e1-9465-cc732078630b] color | IMG_20261205_152337.jpg | github:products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp
+2026-12-05T11:49:54.831Z [8e3d01d7-66bc-4cc9-be8b-28fdc7b8e858] color | IMG_20261205_152152.jpg | github:products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp
+2026-12-05T11:49:54.831Z [01732eae-db0e-4649-b0de-9e752a8c3247] color | IMG_20261205_152135.jpg | github:products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp
