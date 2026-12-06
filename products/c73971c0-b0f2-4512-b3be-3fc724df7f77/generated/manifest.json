@@ -1,0 +1,490 @@
+{
+  "product_id": "c73971c0-b0f2-4512-b3be-3fc724df7f77",
+  "workflow": "AGENTS.md",
+  "source_revision": "ac59a9409670fc093df48fd86e8a43bdc612514d",
+  "status": "COMPLETE",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-06T10:01:09.276288+00:00",
+    "message": "Option 1",
+    "scope": "Generate all five and publish; choose suitable presentation; exact five supplied folder IDs.",
+    "publication_authorized": true,
+    "delegated_presentation_choice": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "40d3bdb18360dbb37f7688220d68d7b7b81f2e10d167d82eec795b72094ab904",
+      "git_blob": "b05731eefb6008be6a440836e819116eff17db9b",
+      "visual_status": "reviewed",
+      "color": "Dusty rose pink",
+      "presentation": "Unfolded upright",
+      "variant_details": "Same tall waist and fine knit, muted pink not terracotta; paper packaging removed"
+    },
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp",
+      "role": "colors",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "bcbe62b0db9b1df9a7c08aa6d08ba209e8e33b54c5fa77c9cd8d176ab2ee2b63",
+      "git_blob": "5c0cf769f50bfbe167cb47c134c25c637ebdfb2c",
+      "visual_status": "reviewed",
+      "color": "Warm golden beige",
+      "presentation": "Unfolded sideways",
+      "variant_details": "Same tall waist and fine textured knit, beige color from current source"
+    },
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "b6473b22e2ff92fd22d6c71bf65ae95a719d40db32fe90b9fd04478e71474768",
+      "git_blob": "de5948caddcc750e081c15b87f6a801740e74cc8",
+      "visual_status": "reviewed",
+      "color": "Black",
+      "presentation": "Partial upright front",
+      "variant_details": "Dark source confirms black knit/waist/gusset and hems; main is structural authority"
+    },
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+      "role": "main",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "a691f6fae2a2b0506e642a55af7de65c392fe5d299836f6874875bb17717e0dc",
+      "git_blob": "c436abae3a570a1fa80c08b9852e99223d944181",
+      "visual_status": "reviewed",
+      "color": "Light heather gray",
+      "presentation": "Unfolded upright on hanger",
+      "evidence": "Very tall plain fine-knit high waist section; body subtle fine vertical textured knit, not previous product pronounced ribs; short straight legs, turned hems and gusset seams"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/description.txt",
+      "sha256": "52130fe927b38b6a34bf08179a19bd38fbd56833f1dd9cb2d7c1cc8abf38a87e"
+    },
+    {
+      "path": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/updates.txt",
+      "sha256": "b1cfca26a70fbeae73780f6709aa44f75b4234607ad2fb411e6a941501882f0c"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__14d9618c-01bd-41de-94d8-c380c9ce59aa__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Dusty rose pink matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__16ab7db4-1bfb-437f-86f0-2ac59d08f484__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Warm golden beige matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__f7351e37-c35c-4dbb-89e8-da8f75cc3e2b__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Black matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain fine-knit waist, subtle body knit, short straight legs, gusset and turned hems compared to own source",
+        "color": "Light neutral heather gray, distinct from blue-gray other Uokin product",
+        "visibility": "Entire high waist and both hems clear",
+        "branding": "No added garment logo; paper card/hanger omitted",
+        "presentation": "Ordinary white non-human product form in gray studio",
+        "limitations": [
+          "Visual color comparison only."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+      "source_id": "70973ef2-a1ff-43bf-9778-d35ae2bffeb1",
+      "role": "main",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112239_b8e35523.png",
+      "request_id": "0587417f-9dba-4789-9020-637a7c6c9359",
+      "color": "Light heather gray",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1086,
+        1448
+      ],
+      "reference_paths": [
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:22:52.856313+00:00",
+      "retries": 0,
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain fine-knit waist, subtle body knit, short straight legs, gusset and turned hems compared to own source",
+        "color": "Light neutral heather gray, distinct from blue-gray other Uokin product",
+        "visibility": "Entire high waist and both hems clear",
+        "branding": "No added garment logo; paper card/hanger omitted",
+        "presentation": "Ordinary white non-human product form in gray studio",
+        "limitations": [
+          "Visual color comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp",
+      "source_id": "14d9618c-01bd-41de-94d8-c380c9ce59aa",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112414_09d2404c.png",
+      "request_id": "9526f56f-ee62-47d5-90ff-f83518658227",
+      "color": "Dusty rose pink",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1086,
+        1448
+      ],
+      "reference_paths": [
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:24:33.954201+00:00",
+      "retries": 0,
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__14d9618c-01bd-41de-94d8-c380c9ce59aa__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Dusty rose pink matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp",
+      "source_id": "16ab7db4-1bfb-437f-86f0-2ac59d08f484",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112418_740ec98c.png",
+      "request_id": "e87719f7-073b-4abb-91c8-3fba29520588",
+      "color": "Warm golden beige",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1086,
+        1448
+      ],
+      "reference_paths": [
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:24:34.057248+00:00",
+      "retries": 0,
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__16ab7db4-1bfb-437f-86f0-2ac59d08f484__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Warm golden beige matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp",
+      "source_id": "f7351e37-c35c-4dbb-89e8-da8f75cc3e2b",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112412_1eced9cd.png",
+      "request_id": "182f6812-3476-9117-a684-940911f920d7",
+      "color": "Black",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1086,
+        1448
+      ],
+      "reference_paths": [
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+        "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:24:34.179247+00:00",
+      "retries": 0,
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__f7351e37-c35c-4dbb-89e8-da8f75cc3e2b__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Black matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "652716b7b763305a620d5269696c7eb7272269a5237d9498b23b1ba5874087c7",
+      "variant_color": "Light heather gray",
+      "request_id": "0587417f-9dba-4789-9020-637a7c6c9359",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain fine-knit waist, subtle body knit, short straight legs, gusset and turned hems compared to own source",
+        "color": "Light neutral heather gray, distinct from blue-gray other Uokin product",
+        "visibility": "Entire high waist and both hems clear",
+        "branding": "No added garment logo; paper card/hanger omitted",
+        "presentation": "Ordinary white non-human product form in gray studio",
+        "limitations": [
+          "Visual color comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__14d9618c-01bd-41de-94d8-c380c9ce59aa__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "0e529cdedb7430c62d8c3ff3a1b4186dcc7de3b42ea1d04140074aea5ab400a0",
+      "variant_color": "Dusty rose pink",
+      "request_id": "9526f56f-ee62-47d5-90ff-f83518658227",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Dusty rose pink matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__16ab7db4-1bfb-437f-86f0-2ac59d08f484__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "09df0f13366288fa7fb665a6734921ad639bd417ad5d0575cffed32586c22c17",
+      "variant_color": "Warm golden beige",
+      "request_id": "e87719f7-073b-4abb-91c8-3fba29520588",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Warm golden beige matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp",
+      "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/color__f7351e37-c35c-4dbb-89e8-da8f75cc3e2b__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "5498a30e27eebd6f001c96619ffd8bbc599b5711ffeb7aec706b37351cae6a20",
+      "variant_color": "Black",
+      "request_id": "182f6812-3476-9117-a684-940911f920d7",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Very tall plain waist, subtle textured body, gusset/turned hems checked against selected product originals",
+        "color": "Black matches own source visually",
+        "visibility": "Full high waistband, sides and both hems clear",
+        "scene_consistency": "Same white form, gray studio, framing and light direction",
+        "branding": "No added text/garment logo",
+        "limitations": [
+          "Visual color comparison only; dark source construction reinforced by own main reference."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 3,
+    "supplemental_sources": 0,
+    "submitted_generation_attempts": 4,
+    "returned_image_files": 4,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 4,
+    "approved_main_images": 1,
+    "approved_color_images": 3,
+    "accounted_for_sources": 4,
+    "required_showcase_sources": 4,
+    "qa_failed_returned_attempts": 0
+  },
+  "updated_at": "2026-12-06T10:25:05.690870+00:00",
+  "product_name": "Uokin Fit Short \u2014 tall waist / subtle textured knit",
+  "catalog_mode": "non_human_mannequin",
+  "garment_spec": {
+    "pieces": 1,
+    "construction": "Very tall plain fine-knit waist section, subtle finely textured vertical knit body, short straight legs and turned hems, gusset seams. Opaque matte stretch knit. No garment logo, no pockets, no padded panels. Removable hanger and packaging excluded. Use only this product original references, distinct from other Uokin product."
+  },
+  "alternative_acceptance": "owner_delegated_presentation_choice",
+  "construction_references": [
+    "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial apparel studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte warm-gray floor",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Eye-level straight-on near-front full garment",
+    "subject_position": "Centered with generous garment margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product catalog",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Simplified freestanding matte-white non-human retail display form; no anatomy detail; full garment visible",
+  "camera_profile": {
+    "requested_aspect_ratio": "portrait",
+    "actual_dimensions": [
+      1086,
+      1448
+    ],
+    "note": "Actual tool dimensions accepted after full-garment QA, without stretching; representative anchors batch composition.",
+    "aspect_ratio_discrepancy_note": "Tool may return a different ratio from requested; actual representative dimensions are recorded and matched within this product, without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/14d9618c-01bd-41de-94d8-c380c9ce59aa.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/16ab7db4-1bfb-437f-86f0-2ac59d08f484.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/colors/f7351e37-c35c-4dbb-89e8-da8f75cc3e2b.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    }
+  ],
+  "representative": {
+    "source": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/main/70973ef2-a1ff-43bf-9778-d35ae2bffeb1.webp",
+    "output": "products/c73971c0-b0f2-4512-b3be-3fc724df7f77/generated/main__70973ef2-a1ff-43bf-9778-d35ae2bffeb1__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "sha256": "652716b7b763305a620d5269696c7eb7272269a5237d9498b23b1ba5874087c7",
+    "variant_color": "Light heather gray",
+    "request_id": "0587417f-9dba-4789-9020-637a7c6c9359",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Very tall plain fine-knit waist, subtle body knit, short straight legs, gusset and turned hems compared to own source",
+      "color": "Light neutral heather gray, distinct from blue-gray other Uokin product",
+      "visibility": "Entire high waist and both hems clear",
+      "branding": "No added garment logo; paper card/hanger omitted",
+      "presentation": "Ordinary white non-human product form in gray studio",
+      "limitations": [
+        "Visual color comparison only."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "final_reconciliation": {
+    "sources": 4,
+    "approved_outputs": 4,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "presentation_choice_reason": "Owner delegated suitable presentation. Non-human retail form keeps complete undergarment/high waist/straps visible without extra clothing obscuring design."
+}

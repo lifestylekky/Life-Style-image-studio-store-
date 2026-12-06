@@ -1,0 +1,415 @@
+{
+  "product_id": "8539121e-8e98-4b4a-a028-90994a40fe72",
+  "workflow": "AGENTS.md",
+  "source_revision": "ac59a9409670fc093df48fd86e8a43bdc612514d",
+  "status": "COMPLETE",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-06T10:01:09.276288+00:00",
+    "message": "Option 1",
+    "scope": "Generate all five and publish; choose suitable presentation; exact five supplied folder IDs.",
+    "publication_authorized": true,
+    "delegated_presentation_choice": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "role": "colors",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "5772c16e35acfd3ac585b002b190db2380c6921db7fecca10b3424dc856650e6",
+      "git_blob": "69b01c4dba993c91a08cec3c83de9b152e7ea4b3",
+      "visual_status": "reviewed",
+      "color": "Black charcoal",
+      "presentation": "Unfolded exterior, waistband at top",
+      "variant_details": "Same fine microperforated fabric, broad waistband, short legs and reinforced lower center seam panel"
+    },
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "role": "main",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "51f120bf300f6ea30d33dbbcdfba36e084811ed24430b049f97863cccf6148be",
+      "git_blob": "4bbeb40bec1bca4745ec6b51a80c0c8d2e7df581",
+      "visual_status": "reviewed",
+      "color": "Golden beige",
+      "presentation": "Unfolded exterior, photographed upside down; waistband at image bottom",
+      "evidence": "Fine perforated mesh body, broad smooth knitted waistband, short legs, natural padded rear shaping"
+    },
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/0d79dbe9-7517-40b7-8b85-e4ee4b343d39.webp",
+      "role": "other",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "4bfcf46261e2984429f96db6c0b3f18882d268717d0c832127fb2aebb8b1317f",
+      "git_blob": "0c3578ce4c728013a99c1478ae150392328fa371",
+      "visual_status": "reviewed",
+      "color": "Black charcoal",
+      "presentation": "Supplemental inside-out construction view",
+      "evidence": "Broad one-piece inner padded panel with center channel; do not copy inside panel as exterior"
+    },
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/655c8552-1161-4c7f-98b2-df1cbeb34322.webp",
+      "role": "other",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "f178ff6970d389c6206841d52bce695b16ae86185fda17e5b23f3bf336dbb26a",
+      "git_blob": "506a097d0834208121e833e08aba29a715637cc0",
+      "visual_status": "reviewed",
+      "color": "Golden beige",
+      "presentation": "Supplemental inside-out construction, upside down",
+      "evidence": "Broad inner padded insert with center channel and bound curved join; confirms authentic integrated padding"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/description.txt",
+      "sha256": "61a18c4a901921a497e5394a485c7cedb7069471a47e601b60f462b3949b476e"
+    },
+    {
+      "path": "products/8539121e-8e98-4b4a-a028-90994a40fe72/updates.txt",
+      "sha256": "e4de0acf0e30f2aff49b043fff0cecfb71ab26be10f0b9faec4c2fbeca1db90b"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/color__e70879e9-d2ac-4727-ae98-f0c9541553b2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Corrected lower-center stitched reinforcement height/width visually compared to original black exterior; broad waistband and short legs retained",
+        "fabric_color": "Black charcoal fine perforated mesh matches source; inner smooth pad not incorrectly exposed",
+        "visibility": "Complete waistband and both leg hems visible",
+        "scene_consistency": "Same white form, neutral studio, lighting, framing and scale",
+        "limitations": [
+          "Source-facing exterior construction shown; no numerical pad thickness or shaping claims."
+        ]
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+        "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+        "material_color": "Golden beige and visible microperforation match source",
+        "visibility": "Complete waistband and both leg hems visible",
+        "limitations": [
+          "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+          "Visual shade comparison only."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "source_id": "68c168f6-0551-4a09-9f70-d61f9973b52a",
+      "role": "main",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111021_71b3f2b9.png",
+      "request_id": "3a2b5aa5-1f33-4718-b4aa-d09d18f12b84",
+      "color": "Golden beige",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/655c8552-1161-4c7f-98b2-df1cbeb34322.webp"
+      ],
+      "result": "qa_failed_not_saved",
+      "time": "2026-12-06T10:10:32.751007+00:00",
+      "retries": 0,
+      "qa": {
+        "decision": "FAIL",
+        "reason": "Returned view reads as plain front shorts; does not show the documented two rear padded panel zones from the exterior source. Require a neutral rear garment construction view."
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "source_id": "68c168f6-0551-4a09-9f70-d61f9973b52a",
+      "role": "main",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111148_d529ce29.png",
+      "request_id": "ef19cc44-3119-4200-a229-ab03a2b896d4",
+      "color": "Golden beige",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/655c8552-1161-4c7f-98b2-df1cbeb34322.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:12:00.432856+00:00",
+      "retries": 1,
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+        "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+        "material_color": "Golden beige and visible microperforation match source",
+        "visibility": "Complete waistband and both leg hems visible",
+        "limitations": [
+          "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "source_id": "e70879e9-d2ac-4727-ae98-f0c9541553b2",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111312_83e6fb3c.png",
+      "request_id": "18ba650b-05ca-48bb-9126-52cb86113881",
+      "color": "Black charcoal",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/0d79dbe9-7517-40b7-8b85-e4ee4b343d39.webp"
+      ],
+      "result": "qa_failed_not_saved",
+      "time": "2026-12-06T10:13:23.943724+00:00",
+      "retries": 0,
+      "qa": {
+        "decision": "FAIL",
+        "reason": "Black source clearly shows a rectangular stitched lower-center reinforcement panel; output smoothed it away."
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "source_id": "e70879e9-d2ac-4727-ae98-f0c9541553b2",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111435_83cbeda0.png",
+      "request_id": "15b1d351-1686-4154-bbde-090fc4d92fc5",
+      "color": "Black charcoal",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png"
+      ],
+      "result": "qa_failed_not_saved",
+      "time": "2026-12-06T10:14:45.502797+00:00",
+      "retries": 1,
+      "qa": {
+        "decision": "FAIL",
+        "reason": "Rectangular center seam now visible but extends too high toward waistband compared with original; shorten to lower section."
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "source_id": "e70879e9-d2ac-4727-ae98-f0c9541553b2",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111636_56bab8f2.png",
+      "request_id": "060befde-d4ee-4eff-97d2-8670a1270a99",
+      "color": "Black charcoal",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:16:47.828992+00:00",
+      "retries": 2,
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/color__e70879e9-d2ac-4727-ae98-f0c9541553b2__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Corrected lower-center stitched reinforcement height/width visually compared to original black exterior; broad waistband and short legs retained",
+        "fabric_color": "Black charcoal fine perforated mesh matches source; inner smooth pad not incorrectly exposed",
+        "visibility": "Complete waistband and both leg hems visible",
+        "scene_consistency": "Same white form, neutral studio, lighting, framing and scale",
+        "limitations": [
+          "Source-facing exterior construction shown; no numerical pad thickness or shaping claims."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "28e24650a0655f7566e201a7f6cbf30e050a7cd834d39d64a8bc0e30e886aeed",
+      "variant_color": "Golden beige",
+      "request_id": "ef19cc44-3119-4200-a229-ab03a2b896d4",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+        "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+        "material_color": "Golden beige and visible microperforation match source",
+        "visibility": "Complete waistband and both leg hems visible",
+        "limitations": [
+          "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/color__e70879e9-d2ac-4727-ae98-f0c9541553b2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "bee4af29ae2e155a4dd6cee03c95f6e16d25609c6615d3f0de2bba2d73f7793b",
+      "variant_color": "Black charcoal",
+      "request_id": "060befde-d4ee-4eff-97d2-8670a1270a99",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Corrected lower-center stitched reinforcement height/width visually compared to original black exterior; broad waistband and short legs retained",
+        "fabric_color": "Black charcoal fine perforated mesh matches source; inner smooth pad not incorrectly exposed",
+        "visibility": "Complete waistband and both leg hems visible",
+        "scene_consistency": "Same white form, neutral studio, lighting, framing and scale",
+        "limitations": [
+          "Source-facing exterior construction shown; no numerical pad thickness or shaping claims."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 1,
+    "supplemental_sources": 2,
+    "submitted_generation_attempts": 5,
+    "returned_image_files": 5,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 2,
+    "approved_main_images": 1,
+    "approved_color_images": 1,
+    "accounted_for_sources": 4,
+    "required_showcase_sources": 2,
+    "qa_failed_returned_attempts": 3
+  },
+  "updated_at": "2026-12-06T10:17:20.947422+00:00",
+  "product_name": "Amore Back Padded Short",
+  "catalog_mode": "non_human_mannequin",
+  "garment_spec": {
+    "pieces": 1,
+    "construction": "Short-leg shapewear with wide plain knitted waistband, fine microperforated stretch body and genuine integrated rear padded panel. External and inside-out references distinguished; no lace, closures or pockets. Preserve actual perforations rather than making fabric opaque. Upright exterior product view, complete waistband and both short legs."
+  },
+  "alternative_acceptance": "owner_delegated_presentation_choice",
+  "construction_references": [
+    "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial apparel studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte warm-gray floor",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Straight-on source-documented exterior view, same product scale; no invented unseen construction",
+    "subject_position": "Centered with generous garment margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product catalog",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Simplified freestanding matte-white non-human retail display form; no anatomy detail; full garment visible",
+  "camera_profile": {
+    "requested_aspect_ratio": "portrait",
+    "actual_dimensions": [
+      1312,
+      1199
+    ],
+    "note": "Actual tool dimensions accepted after full-garment QA, without stretching; representative anchors batch composition.",
+    "aspect_ratio_discrepancy_note": "Tool may return a different ratio from requested; actual representative dimensions are recorded and matched within this product, without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    }
+  ],
+  "supplemental_reference_usage": {
+    "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/0d79dbe9-7517-40b7-8b85-e4ee4b343d39.webp": "Inside-out padded panel construction evidence only; not a separate commercial color output.",
+    "products/8539121e-8e98-4b4a-a028-90994a40fe72/other/655c8552-1161-4c7f-98b2-df1cbeb34322.webp": "Inside-out padded panel construction evidence only; not a separate commercial color output."
+  },
+  "representative": {
+    "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+    "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1312,
+      1199
+    ],
+    "sha256": "28e24650a0655f7566e201a7f6cbf30e050a7cd834d39d64a8bc0e30e886aeed",
+    "variant_color": "Golden beige",
+    "request_id": "ef19cc44-3119-4200-a229-ab03a2b896d4",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+      "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+      "material_color": "Golden beige and visible microperforation match source",
+      "visibility": "Complete waistband and both leg hems visible",
+      "limitations": [
+        "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+        "Visual shade comparison only."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "final_reconciliation": {
+    "sources": 2,
+    "approved_outputs": 2,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "presentation_choice_reason": "Owner delegated suitable presentation. Non-human retail form keeps complete undergarment/high waist/straps visible without extra clothing obscuring design."
+}

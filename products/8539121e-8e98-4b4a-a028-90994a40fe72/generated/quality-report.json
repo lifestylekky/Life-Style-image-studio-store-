@@ -1,0 +1,114 @@
+{
+  "product_id": "8539121e-8e98-4b4a-a028-90994a40fe72",
+  "status": "COMPLETE",
+  "result": "All required main/color sources have visually QA-passed outputs; supplemental evidence reviewed.",
+  "source_results": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/color__e70879e9-d2ac-4727-ae98-f0c9541553b2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Corrected lower-center stitched reinforcement height/width visually compared to original black exterior; broad waistband and short legs retained",
+        "fabric_color": "Black charcoal fine perforated mesh matches source; inner smooth pad not incorrectly exposed",
+        "visibility": "Complete waistband and both leg hems visible",
+        "scene_consistency": "Same white form, neutral studio, lighting, framing and scale",
+        "limitations": [
+          "Source-facing exterior construction shown; no numerical pad thickness or shaping claims."
+        ]
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+        "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+        "material_color": "Golden beige and visible microperforation match source",
+        "visibility": "Complete waistband and both leg hems visible",
+        "limitations": [
+          "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+          "Visual shade comparison only."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/main/68c168f6-0551-4a09-9f70-d61f9973b52a.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/main__68c168f6-0551-4a09-9f70-d61f9973b52a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "28e24650a0655f7566e201a7f6cbf30e050a7cd834d39d64a8bc0e30e886aeed",
+      "variant_color": "Golden beige",
+      "request_id": "ef19cc44-3119-4200-a229-ab03a2b896d4",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Wide knitted waistband, short legs, fine perforated exterior and shallow central rear channel compared to exterior and inside-out originals",
+        "view": "Neutral rear exterior; integrated padding remains under mesh, not exposed inner lining",
+        "material_color": "Golden beige and visible microperforation match source",
+        "visibility": "Complete waistband and both leg hems visible",
+        "limitations": [
+          "Padding thickness cannot be measured from photos; no numeric shaping claims.",
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/8539121e-8e98-4b4a-a028-90994a40fe72/colors/e70879e9-d2ac-4727-ae98-f0c9541553b2.webp",
+      "output": "products/8539121e-8e98-4b4a-a028-90994a40fe72/generated/color__e70879e9-d2ac-4727-ae98-f0c9541553b2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "bee4af29ae2e155a4dd6cee03c95f6e16d25609c6615d3f0de2bba2d73f7793b",
+      "variant_color": "Black charcoal",
+      "request_id": "060befde-d4ee-4eff-97d2-8670a1270a99",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Corrected lower-center stitched reinforcement height/width visually compared to original black exterior; broad waistband and short legs retained",
+        "fabric_color": "Black charcoal fine perforated mesh matches source; inner smooth pad not incorrectly exposed",
+        "visibility": "Complete waistband and both leg hems visible",
+        "scene_consistency": "Same white form, neutral studio, lighting, framing and scale",
+        "limitations": [
+          "Source-facing exterior construction shown; no numerical pad thickness or shaping claims."
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 1,
+    "supplemental_sources": 2,
+    "submitted_generation_attempts": 5,
+    "returned_image_files": 5,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 2,
+    "approved_main_images": 1,
+    "approved_color_images": 1,
+    "accounted_for_sources": 4,
+    "required_showcase_sources": 2,
+    "qa_failed_returned_attempts": 3
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "scene_consistency": "PASS",
+  "final_reconciliation": {
+    "sources": 2,
+    "approved_outputs": 2,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "qa_failed_attempts": 3,
+  "moderation_rejections": 0
+}

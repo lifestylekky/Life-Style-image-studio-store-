@@ -1,0 +1,490 @@
+{
+  "product_id": "ed4b00f5-cdb6-4509-a1c7-643f4a902460",
+  "workflow": "AGENTS.md",
+  "source_revision": "ac59a9409670fc093df48fd86e8a43bdc612514d",
+  "status": "COMPLETE",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-06T10:01:09.276288+00:00",
+    "message": "Option 1",
+    "scope": "Generate all five and publish; choose suitable presentation; exact five supplied folder IDs.",
+    "publication_authorized": true,
+    "delegated_presentation_choice": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp",
+      "role": "colors",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "77d9e9c94054a8a67ac82dfc4a97204b48e24bfe6db68faeac0b02e016049862",
+      "git_blob": "bfe9c14f023610ff4f137e9d27c67f4a52f62b49",
+      "visual_status": "reviewed",
+      "color": "Black",
+      "presentation": "Unfolded sideways",
+      "variant_details": "Same high waist, fine rib body; all black"
+    },
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp",
+      "role": "colors",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "36ebeeeace9b1c47c434ac2c867f300e8cb4c68b016d3236d65244b8768f6398",
+      "git_blob": "3b9e17e2bcf394de27458699f2d78c09c8be87ff",
+      "visual_status": "reviewed",
+      "color": "Warm taupe beige",
+      "presentation": "Unfolded sideways",
+      "variant_details": "Same rib structure and tall plain waist; warm gray-tan"
+    },
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp",
+      "role": "colors",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "aspect_ratio": "2200:1650",
+      "sha256": "f66cc42fbf04bfa9474f9ead245fa647d5805f1ac1752fb79655c5ab416c25a9",
+      "git_blob": "861251e2c0afd5cfa7548977c35990edab4aa9fc",
+      "visual_status": "reviewed",
+      "color": "Muted terracotta rose",
+      "presentation": "Unfolded sideways",
+      "variant_details": "Same rib structure and tall plain waist; warm muted pink-rust"
+    },
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+      "role": "main",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "df7cbcbba1c1f83b62d97aa9168129bfdddb7640c9565af75145b07d2cac9294",
+      "git_blob": "4a22ed234375570619b80fee5adbd487fd974039",
+      "visual_status": "reviewed",
+      "color": "Cool blue gray",
+      "presentation": "Unfolded upright",
+      "evidence": "Tall smooth fine-knit waist panel, vertically fine-ribbed shorts body, short legs, turned hems, knit gusset seam; brand only on removable paper packaging"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/description.txt",
+      "sha256": "d39fc9368de63c2d26c2c0364acf1503a051e9de35e4e4065ab11184507dc34e"
+    },
+    {
+      "path": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/updates.txt",
+      "sha256": "cdea464322c9a38010bb2342f289816e03513b2391e6d87fdf34972cd421594a"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__1ba7e891-0cf2-4dd4-9def-a5f3d42d2755__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Black opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__2f6919bd-6057-4a00-b1b9-5da76058740d__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Warm taupe beige opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__4f061e41-7832-41e8-9485-88df5606c1a6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Muted terracotta rose opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist panel above vertical ribbed body, short legs, turned hems and gusset compared to unfolded original",
+        "material_color": "Opaque matte ribbed stretch knit, cool blue-gray shade visually matched",
+        "visibility": "Whole high waist and both hems clear",
+        "branding": "Paper packaging removed; no logo invented on garment",
+        "presentation": "Complete non-human catalog display, neutral studio",
+        "limitations": [
+          "Visual color comparison, not calibrated."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+      "source_id": "95fbb6a0-7776-4e43-977a-b26b1c50d2d6",
+      "role": "main",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_111854_c4bf9402.png",
+      "request_id": "415c0d97-648e-45ab-81b9-612fb1db1874",
+      "color": "Cool blue gray",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:19:06.708701+00:00",
+      "retries": 0,
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist panel above vertical ribbed body, short legs, turned hems and gusset compared to unfolded original",
+        "material_color": "Opaque matte ribbed stretch knit, cool blue-gray shade visually matched",
+        "visibility": "Whole high waist and both hems clear",
+        "branding": "Paper packaging removed; no logo invented on garment",
+        "presentation": "Complete non-human catalog display, neutral studio",
+        "limitations": [
+          "Visual color comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp",
+      "source_id": "1ba7e891-0cf2-4dd4-9def-a5f3d42d2755",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112033_ffaae066.png",
+      "request_id": "d90bf91b-e73f-4e57-be6a-28950cd68e7a",
+      "color": "Black",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:20:53.397154+00:00",
+      "retries": 0,
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__1ba7e891-0cf2-4dd4-9def-a5f3d42d2755__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Black opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp",
+      "source_id": "2f6919bd-6057-4a00-b1b9-5da76058740d",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112029_7afc3835.png",
+      "request_id": "914f4ca2-a1ac-416a-ad6c-4ad32673e048",
+      "color": "Warm taupe beige",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:20:53.477141+00:00",
+      "retries": 0,
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__2f6919bd-6057-4a00-b1b9-5da76058740d__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Warm taupe beige opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp",
+      "source_id": "4f061e41-7832-41e8-9485-88df5606c1a6",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112037_d5dd8cfa.png",
+      "request_id": "77eaa515-6dd8-4012-805d-621a7c3bbcc8",
+      "color": "Muted terracotta rose",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1312,
+        1199
+      ],
+      "reference_paths": [
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+        "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:20:53.521819+00:00",
+      "retries": 0,
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__4f061e41-7832-41e8-9485-88df5606c1a6__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Muted terracotta rose opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "27ef6cdedbcd9554a0a442c5897a6637f30048602be049440c1e1c0d17ff2ac0",
+      "variant_color": "Cool blue gray",
+      "request_id": "415c0d97-648e-45ab-81b9-612fb1db1874",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist panel above vertical ribbed body, short legs, turned hems and gusset compared to unfolded original",
+        "material_color": "Opaque matte ribbed stretch knit, cool blue-gray shade visually matched",
+        "visibility": "Whole high waist and both hems clear",
+        "branding": "Paper packaging removed; no logo invented on garment",
+        "presentation": "Complete non-human catalog display, neutral studio",
+        "limitations": [
+          "Visual color comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__1ba7e891-0cf2-4dd4-9def-a5f3d42d2755__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "cfec2200fc781234d217c2b91b29b8c487f9abfd879629cc4ceaa64398436618",
+      "variant_color": "Black",
+      "request_id": "d90bf91b-e73f-4e57-be6a-28950cd68e7a",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Black opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__2f6919bd-6057-4a00-b1b9-5da76058740d__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "8a7a70825a79e996c20eaf3645c97ec1ce1dea3c42f98d991e4cc55e929c1e73",
+      "variant_color": "Warm taupe beige",
+      "request_id": "914f4ca2-a1ac-416a-ad6c-4ad32673e048",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Warm taupe beige opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp",
+      "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/color__4f061e41-7832-41e8-9485-88df5606c1a6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "2cffe0f62f5d525eae150379784a52ec187e2664abe5a22f4f92d1b9dd59447d",
+      "variant_color": "Muted terracotta rose",
+      "request_id": "77eaa515-6dd8-4012-805d-621a7c3bbcc8",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Tall fine-knit waist section, fine vertical rib body, gusset and turned short-leg hems match own unfolded original",
+        "material_color": "Muted terracotta rose opaque matte stretch knit visually matched",
+        "visibility": "Complete waistband and both legs visible",
+        "scene_consistency": "Same white form, gray studio and framing",
+        "added_text_or_items": "None; packaging removed without adding garment logo",
+        "limitations": [
+          "Visual shade comparison only."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 3,
+    "supplemental_sources": 0,
+    "submitted_generation_attempts": 4,
+    "returned_image_files": 4,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 4,
+    "approved_main_images": 1,
+    "approved_color_images": 3,
+    "accounted_for_sources": 4,
+    "required_showcase_sources": 4,
+    "qa_failed_returned_attempts": 0
+  },
+  "updated_at": "2026-12-06T10:21:19.436082+00:00",
+  "product_name": "Uokin Fit Short \u2014 tall smooth waistband / fine rib",
+  "catalog_mode": "non_human_mannequin",
+  "garment_spec": {
+    "pieces": 1,
+    "construction": "High-waist short-leg seamless underlayer/shaping shorts; tall plain fine-knit waist section, fine vertical ribs on body, short legs with turned knit hems and crotch/gusset construction. Opaque matte stretch knit. No logo on garment, no pockets or closures. Paper packaging not part of product. Mannequin selected to keep entire tall waistband visible."
+  },
+  "alternative_acceptance": "owner_delegated_presentation_choice",
+  "construction_references": [
+    "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial apparel studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte warm-gray floor",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Eye-level straight-on near-front full garment",
+    "subject_position": "Centered with generous garment margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product catalog",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Simplified freestanding matte-white non-human retail display form; no anatomy detail; full garment visible",
+  "camera_profile": {
+    "requested_aspect_ratio": "portrait",
+    "actual_dimensions": [
+      1312,
+      1199
+    ],
+    "note": "Actual tool dimensions accepted after full-garment QA, without stretching; representative anchors batch composition.",
+    "aspect_ratio_discrepancy_note": "Tool may return a different ratio from requested; actual representative dimensions are recorded and matched within this product, without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/1ba7e891-0cf2-4dd4-9def-a5f3d42d2755.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/2f6919bd-6057-4a00-b1b9-5da76058740d.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/colors/4f061e41-7832-41e8-9485-88df5606c1a6.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    }
+  ],
+  "representative": {
+    "source": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/main/95fbb6a0-7776-4e43-977a-b26b1c50d2d6.webp",
+    "output": "products/ed4b00f5-cdb6-4509-a1c7-643f4a902460/generated/main__95fbb6a0-7776-4e43-977a-b26b1c50d2d6__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1312,
+      1199
+    ],
+    "sha256": "27ef6cdedbcd9554a0a442c5897a6637f30048602be049440c1e1c0d17ff2ac0",
+    "variant_color": "Cool blue gray",
+    "request_id": "415c0d97-648e-45ab-81b9-612fb1db1874",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Tall fine-knit waist panel above vertical ribbed body, short legs, turned hems and gusset compared to unfolded original",
+      "material_color": "Opaque matte ribbed stretch knit, cool blue-gray shade visually matched",
+      "visibility": "Whole high waist and both hems clear",
+      "branding": "Paper packaging removed; no logo invented on garment",
+      "presentation": "Complete non-human catalog display, neutral studio",
+      "limitations": [
+        "Visual color comparison, not calibrated."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "final_reconciliation": {
+    "sources": 4,
+    "approved_outputs": 4,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "presentation_choice_reason": "Owner delegated suitable presentation. Non-human retail form keeps complete undergarment/high waist/straps visible without extra clothing obscuring design."
+}

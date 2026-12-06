@@ -1,0 +1,692 @@
+{
+  "product_id": "bff36c59-cefb-4855-82c3-bc7e71261b1a",
+  "workflow": "AGENTS.md",
+  "source_revision": "ac59a9409670fc093df48fd86e8a43bdc612514d",
+  "status": "COMPLETE",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-06T10:01:09.276288+00:00",
+    "message": "Option 1",
+    "scope": "Generate all five and publish; choose suitable presentation; exact five supplied folder IDs.",
+    "publication_authorized": true,
+    "delegated_presentation_choice": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "864ca3cb80342fb8c693f9720dcf266e3f464d833839f96e7d2748095c53cf6e",
+      "git_blob": "052d884b6344318b81721d0b4a8110852968eb7a",
+      "visual_status": "reviewed",
+      "color": "Pale blue gray",
+      "presentation": "Folded one cup",
+      "variant_details": "Pale silver-blue floral rose/leaf outlines over blue-gray base, matching plain frame and band"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "89d015048675d70486cb348a8382863f5d6768db4bd70d56653aff19343fdde4",
+      "git_blob": "588e4750f14be6b06e23700f8d503592acc9c046",
+      "visual_status": "reviewed",
+      "color": "Black",
+      "presentation": "Folded front sideways",
+      "variant_details": "Black charcoal tone-on-tone floral jacquard cup pattern, plain black satin-like underband"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "4a6741b96c268a04e38fd9801a6e530b067dc0cdb1268a7b327006aed975b259",
+      "git_blob": "8a20606d25744a20779fafd245a9d65efacec12d",
+      "visual_status": "reviewed",
+      "color": "Deep raspberry red",
+      "presentation": "Folded one cup",
+      "variant_details": "Tonal pink-red rose/leaf jacquard on raspberry, matching frame band straps"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "935a155ca34d1d166169527b4e1fed13b22a6356d4935ef38416b79eecadbac9",
+      "git_blob": "cd8a28df54fc039d07e1939c13f2dc98b3f99a5b",
+      "visual_status": "reviewed",
+      "color": "Dusty mauve taupe",
+      "presentation": "Folded one cup",
+      "variant_details": "Light mauve rose/leaf pattern on gray-mauve, matching plain frame band"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "role": "colors",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "363d0ac50e570a7f6946e8f2455912335fee044a0384a4162009bad70c6c9b36",
+      "git_blob": "c1c5734baaa00e576773d934811698066a425925",
+      "visual_status": "reviewed",
+      "color": "Royal slate blue",
+      "presentation": "Folded one cup",
+      "variant_details": "Lighter tonal blue rose/leaf jacquard, matching plain frame band"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "role": "main",
+      "dimensions": [
+        1650,
+        2200
+      ],
+      "aspect_ratio": "1650:2200",
+      "sha256": "918412dbccb83c4d217e78f19f03f46318fcd121e0e6b400e870f84d15147bb1",
+      "git_blob": "4747ce364b461761870e78f782208261ecce3601",
+      "visual_status": "reviewed",
+      "color": "Warm ivory cream",
+      "presentation": "Unfolded full bra photographed sideways",
+      "evidence": "Full sewn soft cups with horizontal seam, rose/leaf tone-on-tone jacquard cup panels, plain side/center framing, adjustable broad straps, wide smooth satin-like elastic underband with tiny scalloped lower edge; rear hooks at side"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/description.txt",
+      "sha256": "1e970c37b696151188460d0e1456f151d853ed6c096e826e99e5dfb486dbc228"
+    },
+    {
+      "path": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/updates.txt",
+      "sha256": "752ec3008b29f42a91843ba1ce6a10748f7c99d9fd4713279e9e93f173c48208"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__14fb3994-88d5-46cf-a8de-b5fd20c62c7f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Pale blue gray matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__26df52be-2883-4d47-a866-2b0e2447794a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Black matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__7827d3b6-935c-420b-8363-7f02743c5a01__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Deep raspberry red matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__ab49012f-7ce9-4980-b541-18d104595d5f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Dusty mauve taupe matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__aef87e35-8c2d-40ab-8cc6-eb749ddc7d65__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Royal slate blue matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+        "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+        "color": "Warm ivory cream matches main visually",
+        "visibility": "Both straps, cups, side frame and entire underband visible",
+        "presentation": "Ordinary white non-human torso studio",
+        "limitations": [
+          "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "source_id": "f55b11c8-8b88-482c-bc58-3801fe290ba6",
+      "role": "main",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112649_f730279b.png",
+      "request_id": "24cf0f10-2761-47f9-9d64-4e89388f1cbb",
+      "color": "Warm ivory cream",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:27:02.084231+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+        "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+        "color": "Warm ivory cream matches main visually",
+        "visibility": "Both straps, cups, side frame and entire underband visible",
+        "presentation": "Ordinary white non-human torso studio",
+        "limitations": [
+          "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "source_id": "14fb3994-88d5-46cf-a8de-b5fd20c62c7f",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112910_f16fd78d.png",
+      "request_id": "0f876d9e-910f-434d-9f09-918c9fe70f2e",
+      "color": "Pale blue gray",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:29:48.764710+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__14fb3994-88d5-46cf-a8de-b5fd20c62c7f__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Pale blue gray matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "source_id": "26df52be-2883-4d47-a866-2b0e2447794a",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112904_c4ae9f02.png",
+      "request_id": "12b65d0c-b1be-4f11-bd9f-59651856237d",
+      "color": "Black",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:29:48.825595+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__26df52be-2883-4d47-a866-2b0e2447794a__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Black matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "source_id": "7827d3b6-935c-420b-8363-7f02743c5a01",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112907_4657e0e0.png",
+      "request_id": "0999cba9-f734-44cd-9987-ce4b37ed2b03",
+      "color": "Deep raspberry red",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:29:48.881205+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__7827d3b6-935c-420b-8363-7f02743c5a01__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Deep raspberry red matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "source_id": "ab49012f-7ce9-4980-b541-18d104595d5f",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112910_30c0db31.png",
+      "request_id": "9b4e05c1-c017-48e7-b01c-d583b38ac329",
+      "color": "Dusty mauve taupe",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:29:48.925639+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__ab49012f-7ce9-4980-b541-18d104595d5f__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Dusty mauve taupe matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "source_id": "aef87e35-8c2d-40ab-8cc6-eb749ddc7d65",
+      "role": "color",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261206_112929_7da06bbf.png",
+      "request_id": "10bed7af-e229-4183-ace2-a2c674bb0c28",
+      "color": "Royal slate blue",
+      "mode": "non_human_mannequin",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "reference_paths": [
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+        "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp"
+      ],
+      "result": "qa_passed_saved",
+      "time": "2026-12-06T10:29:48.970330+00:00",
+      "retries": 0,
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__aef87e35-8c2d-40ab-8cc6-eb749ddc7d65__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Royal slate blue matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "716e7eb39a6d57ab5f740d7ee8c2bfd1b8ede5b3985917dfe6bd0fff2bedbf0b",
+      "variant_color": "Warm ivory cream",
+      "request_id": "24cf0f10-2761-47f9-9d64-4e89388f1cbb",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+        "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+        "color": "Warm ivory cream matches main visually",
+        "visibility": "Both straps, cups, side frame and entire underband visible",
+        "presentation": "Ordinary white non-human torso studio",
+        "limitations": [
+          "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__14fb3994-88d5-46cf-a8de-b5fd20c62c7f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "74ca4f67791e1b44370bacc104530c667e4e18acc19f5f6b522ff3d92e1d508c",
+      "variant_color": "Pale blue gray",
+      "request_id": "0f876d9e-910f-434d-9f09-918c9fe70f2e",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Pale blue gray matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__26df52be-2883-4d47-a866-2b0e2447794a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "0dcc8511624d90bf36fd1a1bfd40bea24fdf210abc6226de53a7b7e84a6844b4",
+      "variant_color": "Black",
+      "request_id": "12b65d0c-b1be-4f11-bd9f-59651856237d",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Black matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__7827d3b6-935c-420b-8363-7f02743c5a01__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "71b8e92c45e01127e71626b8e6d9f5318b13c6fce462b8bb3247b685d35ec1d0",
+      "variant_color": "Deep raspberry red",
+      "request_id": "0999cba9-f734-44cd-9987-ce4b37ed2b03",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Deep raspberry red matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__ab49012f-7ce9-4980-b541-18d104595d5f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "f291a2c4916c2fe0bfd74cc0bbd55e88cd3ce566f9cbdc99bacac93ec7703636",
+      "variant_color": "Dusty mauve taupe",
+      "request_id": "9b4e05c1-c017-48e7-b01c-d583b38ac329",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Dusty mauve taupe matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__aef87e35-8c2d-40ab-8cc6-eb749ddc7d65__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "2bf5da36f61f0dee85450d72a2fc73874c9a961ad2ea98f4625c481cb2469e3f",
+      "variant_color": "Royal slate blue",
+      "request_id": "10bed7af-e229-4183-ace2-a2c674bb0c28",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Royal slate blue matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 5,
+    "supplemental_sources": 0,
+    "submitted_generation_attempts": 6,
+    "returned_image_files": 6,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 6,
+    "approved_main_images": 1,
+    "approved_color_images": 5,
+    "accounted_for_sources": 6,
+    "required_showcase_sources": 6,
+    "qa_failed_returned_attempts": 0
+  },
+  "updated_at": "2026-12-06T10:30:29.270549+00:00",
+  "product_name": "MT Susa Bra",
+  "catalog_mode": "non_human_mannequin",
+  "garment_spec": {
+    "pieces": 1,
+    "construction": "Soft sewn full-coverage cups with horizontal cup seam and tone-on-tone rose/leaf jacquard cup textile, plain surrounding frame, adjustable wide straps, broad smooth satin-like elastic underband with tiny scalloped bottom. No added wire, molded padding, garment bow or logo. Decorative bow and name are on removable hangtag, not product."
+  },
+  "alternative_acceptance": "owner_delegated_presentation_choice",
+  "construction_references": [
+    "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial apparel studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte warm-gray floor",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Eye-level straight-on near-front full garment",
+    "subject_position": "Centered with generous garment margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product catalog",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Simplified freestanding matte-white non-human retail display form; no anatomy detail; full garment visible",
+  "camera_profile": {
+    "requested_aspect_ratio": "portrait",
+    "actual_dimensions": [
+      1536,
+      1024
+    ],
+    "note": "Actual tool dimensions accepted after full-garment QA, without stretching; representative anchors batch composition.",
+    "aspect_ratio_discrepancy_note": "Tool may return a different ratio from requested; actual representative dimensions are recorded and matched within this product, without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "planned": "Upright near-front non-human display; full product unobstructed; human pose variety not applicable",
+      "accepted": "Upright near-front, full garment unobstructed"
+    }
+  ],
+  "representative": {
+    "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+    "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "716e7eb39a6d57ab5f740d7ee8c2bfd1b8ede5b3985917dfe6bd0fff2bedbf0b",
+    "variant_color": "Warm ivory cream",
+    "request_id": "24cf0f10-2761-47f9-9d64-4e89388f1cbb",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+      "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+      "color": "Warm ivory cream matches main visually",
+      "visibility": "Both straps, cups, side frame and entire underband visible",
+      "presentation": "Ordinary white non-human torso studio",
+      "limitations": [
+        "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "final_reconciliation": {
+    "sources": 6,
+    "approved_outputs": 6,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "presentation_choice_reason": "Owner delegated suitable presentation. Non-human retail form keeps complete undergarment/high waist/straps visible without extra clothing obscuring design."
+}

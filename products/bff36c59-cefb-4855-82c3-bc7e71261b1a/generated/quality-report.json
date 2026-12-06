@@ -1,0 +1,282 @@
+{
+  "product_id": "bff36c59-cefb-4855-82c3-bc7e71261b1a",
+  "status": "COMPLETE",
+  "result": "All required main/color sources have visually QA-passed outputs; supplemental evidence reviewed.",
+  "source_results": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__14fb3994-88d5-46cf-a8de-b5fd20c62c7f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Pale blue gray matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__26df52be-2883-4d47-a866-2b0e2447794a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Black matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__7827d3b6-935c-420b-8363-7f02743c5a01__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Deep raspberry red matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__ab49012f-7ce9-4980-b541-18d104595d5f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Dusty mauve taupe matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__aef87e35-8c2d-40ab-8cc6-eb749ddc7d65__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Royal slate blue matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+        "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+        "color": "Warm ivory cream matches main visually",
+        "visibility": "Both straps, cups, side frame and entire underband visible",
+        "presentation": "Ordinary white non-human torso studio",
+        "limitations": [
+          "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/main/f55b11c8-8b88-482c-bc58-3801fe290ba6.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/main__f55b11c8-8b88-482c-bc58-3801fe290ba6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "716e7eb39a6d57ab5f740d7ee8c2bfd1b8ede5b3985917dfe6bd0fff2bedbf0b",
+      "variant_color": "Warm ivory cream",
+      "request_id": "24cf0f10-2761-47f9-9d64-4e89388f1cbb",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn full cups and horizontal cup seam, plain frame, adjustable straps, satin-like plain band and tiny scalloped lower edge compared with original",
+        "material_pattern": "Tonal ivory rose/leaf jacquard cup panels, mesh-like woven ground and lining coverage visually matched; no new lace edge",
+        "color": "Warm ivory cream matches main visually",
+        "visibility": "Both straps, cups, side frame and entire underband visible",
+        "presentation": "Ordinary white non-human torso studio",
+        "limitations": [
+          "Exact woven motif registration not pixel-certified; visual scale/pattern comparison."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/14fb3994-88d5-46cf-a8de-b5fd20c62c7f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__14fb3994-88d5-46cf-a8de-b5fd20c62c7f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "74ca4f67791e1b44370bacc104530c667e4e18acc19f5f6b522ff3d92e1d508c",
+      "variant_color": "Pale blue gray",
+      "request_id": "0f876d9e-910f-434d-9f09-918c9fe70f2e",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Pale blue gray matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/26df52be-2883-4d47-a866-2b0e2447794a.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__26df52be-2883-4d47-a866-2b0e2447794a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "0dcc8511624d90bf36fd1a1bfd40bea24fdf210abc6226de53a7b7e84a6844b4",
+      "variant_color": "Black",
+      "request_id": "12b65d0c-b1be-4f11-bd9f-59651856237d",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Black matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/7827d3b6-935c-420b-8363-7f02743c5a01.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__7827d3b6-935c-420b-8363-7f02743c5a01__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "71b8e92c45e01127e71626b8e6d9f5318b13c6fce462b8bb3247b685d35ec1d0",
+      "variant_color": "Deep raspberry red",
+      "request_id": "0999cba9-f734-44cd-9987-ce4b37ed2b03",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Deep raspberry red matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/ab49012f-7ce9-4980-b541-18d104595d5f.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__ab49012f-7ce9-4980-b541-18d104595d5f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "f291a2c4916c2fe0bfd74cc0bbd55e88cd3ce566f9cbdc99bacac93ec7703636",
+      "variant_color": "Dusty mauve taupe",
+      "request_id": "9b4e05c1-c017-48e7-b01c-d583b38ac329",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Dusty mauve taupe matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/colors/aef87e35-8c2d-40ab-8cc6-eb749ddc7d65.webp",
+      "output": "products/bff36c59-cefb-4855-82c3-bc7e71261b1a/generated/color__aef87e35-8c2d-40ab-8cc6-eb749ddc7d65__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "2bf5da36f61f0dee85450d72a2fc73874c9a961ad2ea98f4625c481cb2469e3f",
+      "variant_color": "Royal slate blue",
+      "request_id": "10bed7af-e229-4183-ace2-a2c674bb0c28",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn full cups/horizontal seams, plain surrounding frame, broad adjustable straps and satin-like scallop-edge band compared with own originals",
+        "color": "Royal slate blue matched visually against variant source",
+        "textile_pattern": "Tonal rose/leaf jacquard geometry, density and contrast checked; black remains low-contrast, blue/red stay tone-on-tone",
+        "visibility": "Both complete straps, cups, side framing and whole band within frame",
+        "scene_consistency": "Same white non-human torso and studio/camera/light",
+        "added_items": "No tag, garment bow or added text",
+        "limitations": [
+          "Source lighting varies; visual shade and woven-pattern match, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 5,
+    "supplemental_sources": 0,
+    "submitted_generation_attempts": 6,
+    "returned_image_files": 6,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 6,
+    "approved_main_images": 1,
+    "approved_color_images": 5,
+    "accounted_for_sources": 6,
+    "required_showcase_sources": 6,
+    "qa_failed_returned_attempts": 0
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "scene_consistency": "PASS",
+  "final_reconciliation": {
+    "sources": 6,
+    "approved_outputs": 6,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "qa_failed_attempts": 0,
+  "moderation_rejections": 0
+}

@@ -1,0 +1,350 @@
+{
+  "product_id": "76ff35d3-0c33-4ff4-ba77-156d910f0357",
+  "status": "COMPLETE",
+  "result": "All required main/color sources have visually QA-passed outputs; supplemental evidence reviewed.",
+  "source_results": [
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/11864863-222e-472b-895c-333e7a5a1163.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__11864863-222e-472b-895c-333e7a5a1163__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Black matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/6252e9e8-c205-4d6e-b6da-f2a0f38ed579.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__6252e9e8-c205-4d6e-b6da-f2a0f38ed579__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Heather gray taupe matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/9ee04a23-6921-4bd2-9aea-286bf22ede32.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__9ee04a23-6921-4bd2-9aea-286bf22ede32__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Dusty pale rose taupe matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/ca7cd6b1-dc6a-4436-b524-9c5043d69dd6.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__ca7cd6b1-dc6a-4436-b524-9c5043d69dd6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Pale sage gray matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/d88278b6-6d83-4993-988c-b0de0c56494c.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__d88278b6-6d83-4993-988c-b0de0c56494c__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Dusty rose pink matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/e587c23f-1799-44a6-bbc3-1fea0789c759.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__e587c23f-1799-44a6-bbc3-1fea0789c759__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Heather slate blue matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/f05a4719-2bbb-4735-a573-dfd8ff8ea4fe.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__f05a4719-2bbb-4735-a573-dfd8ff8ea4fe__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Warm ivory cream matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/main/26ba02aa-635f-4573-bee4-627f763cc9a7.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/main__26ba02aa-635f-4573-bee4-627f763cc9a7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn cups, horizontal cup seams, outer panels, broad plain underband/scalloped edge and broad adjustable straps match full original",
+        "color": "Pale taupe beige matches main visually",
+        "print": "Corrected two-white-flower brown-stem sprigs, small scale and pale speckles compared with folded originals",
+        "complete_product": "Both straps, cups, side wings and entire underband visible",
+        "presentation": "Ordinary non-human torso catalog, locked gray studio",
+        "limitations": [
+          "Visual color match, not calibrated; exact fabric-print registration not pixel-certified."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/main/26ba02aa-635f-4573-bee4-627f763cc9a7.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/main__26ba02aa-635f-4573-bee4-627f763cc9a7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "1b3bb0e861d531f65bf604a2edb0ffa5605dbd551fdc7a2ac38d99104f37ea37",
+      "variant_color": "Pale taupe beige",
+      "request_id": "3ff23060-d0d1-4965-b402-e144a3de0740",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Soft sewn cups, horizontal cup seams, outer panels, broad plain underband/scalloped edge and broad adjustable straps match full original",
+        "color": "Pale taupe beige matches main visually",
+        "print": "Corrected two-white-flower brown-stem sprigs, small scale and pale speckles compared with folded originals",
+        "complete_product": "Both straps, cups, side wings and entire underband visible",
+        "presentation": "Ordinary non-human torso catalog, locked gray studio",
+        "limitations": [
+          "Visual color match, not calibrated; exact fabric-print registration not pixel-certified."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/11864863-222e-472b-895c-333e7a5a1163.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__11864863-222e-472b-895c-333e7a5a1163__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "bf926785a2b599ed2a3f2f9e8a1c5d1589c94c3c63e7ede8006a5a8d1a60a915",
+      "variant_color": "Black",
+      "request_id": "21be5969-e5e0-488a-bf72-64376e7c5d3c",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Black matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/6252e9e8-c205-4d6e-b6da-f2a0f38ed579.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__6252e9e8-c205-4d6e-b6da-f2a0f38ed579__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "cc15203301ec65472f32136c60075039a30f6ba3f6fa261329c66c50d89a5a11",
+      "variant_color": "Heather gray taupe",
+      "request_id": "40d09784-3398-4c21-a28c-ef546c05e51f",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Heather gray taupe matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/9ee04a23-6921-4bd2-9aea-286bf22ede32.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__9ee04a23-6921-4bd2-9aea-286bf22ede32__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "78a990bbd0b5db051f69a4e7a2d4f7c905386669eb734c1f50db26e3770b59e0",
+      "variant_color": "Dusty pale rose taupe",
+      "request_id": "3b7a4dd5-c1f5-4730-b38e-ab2089899af8",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Dusty pale rose taupe matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/ca7cd6b1-dc6a-4436-b524-9c5043d69dd6.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__ca7cd6b1-dc6a-4436-b524-9c5043d69dd6__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "ee8ff0f48e7f21b49387d78f392b5f4593b64b3cb1868b533c6d7ed8402cf325",
+      "variant_color": "Pale sage gray",
+      "request_id": "315fde1d-d729-4086-9310-bd2bdcba0645",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Pale sage gray matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/d88278b6-6d83-4993-988c-b0de0c56494c.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__d88278b6-6d83-4993-988c-b0de0c56494c__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "b593c3ecb50275a7fdb4c05aee39d21df4c7580ca573bd7d3cb2e3a966e04871",
+      "variant_color": "Dusty rose pink",
+      "request_id": "9f9e0eb4-d303-45cc-91b6-9fbc113de328",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Dusty rose pink matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/e587c23f-1799-44a6-bbc3-1fea0789c759.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__e587c23f-1799-44a6-bbc3-1fea0789c759__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "8743e6265a35150e2e4d171bc68d2d407fb07e09990b4f02c00f6c8855e959f8",
+      "variant_color": "Heather slate blue",
+      "request_id": "36309575-1a82-4151-9227-0df0702ab3bf",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Heather slate blue matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    },
+    {
+      "source": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/colors/f05a4719-2bbb-4735-a573-dfd8ff8ea4fe.webp",
+      "output": "products/76ff35d3-0c33-4ff4-ba77-156d910f0357/generated/color__f05a4719-2bbb-4735-a573-dfd8ff8ea4fe__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "e1235578ede144d1ffa973d638a24e90225f0d55c7e68c642e7179703e1d64af",
+      "variant_color": "Warm ivory cream",
+      "request_id": "f15eddaa-514f-4614-834a-1b897f95d147",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Sewn cup cross-seams and outer reinforcement, plain adjustable straps and broad scallop-edge underband visually match same-product unfolded reference",
+        "color": "Warm ivory cream matches individual variant reference visually",
+        "print": "Two white flowers on brown stem, small repeat scale and pale speckles checked",
+        "visibility": "Both straps, cups, wings and entire underband visible",
+        "scene_consistency": "Same white non-human torso, background and camera-left light",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated."
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 7,
+    "supplemental_sources": 0,
+    "submitted_generation_attempts": 9,
+    "returned_image_files": 9,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 8,
+    "approved_main_images": 1,
+    "approved_color_images": 7,
+    "accounted_for_sources": 8,
+    "required_showcase_sources": 8,
+    "qa_failed_returned_attempts": 1
+  },
+  "completion_scope": "Owner-approved delegated non_human_mannequin deliverable",
+  "scene_consistency": "PASS",
+  "final_reconciliation": {
+    "sources": 8,
+    "approved_outputs": 8,
+    "source_integrity": "PASS",
+    "individual_mapping_check": "PASS",
+    "scene_consistency": "PASS",
+    "all_images_directly_in_generated": true,
+    "same_product_reference_check": "PASS",
+    "actual_dimensions_consistent_within_product": true
+  },
+  "qa_failed_attempts": 1,
+  "moderation_rejections": 0
+}
