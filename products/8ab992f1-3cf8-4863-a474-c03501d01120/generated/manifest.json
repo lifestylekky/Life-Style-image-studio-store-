@@ -1,0 +1,695 @@
+{
+  "product_id": "8ab992f1-3cf8-4863-a474-c03501d01120",
+  "product_name": "Thong Panty \u2014 open web embroidery with ring connectors",
+  "source_revision": "4abc3ca7c18667e694eaa226285f75b7173d3fb4",
+  "workflow": "AGENTS.md",
+  "status": "COMPLETE",
+  "catalog_mode": "non_human_mannequin",
+  "alternative_acceptance": "owner_explicitly_accepted_non_human_retail_display",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-09T19:12:25.262035+00:00",
+    "message": "Generate all 3 and publish \u2014 non-human retail display",
+    "generation_authorized": true,
+    "publication_authorized": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "dbb4ba0191f2bd8e4e570ea5a773bcec1e571c744ecf063314c4e8d8136b5f79",
+      "git_blob": "87a9eaf4f990e5b60fedf085f228e62aae0e3206",
+      "visual_status": "reviewed",
+      "color": "Royal blue",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Matching blue embroidery, front mesh and bound lower section; pink behind is unrelated"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "a0ab413059639ce0f587bfa59f6b11509b86d02da43d3e1a4c81e8a5c16cc8b9",
+      "git_blob": "387d5d51b4993c67def27f903fa1905300b5e37e",
+      "visual_status": "reviewed",
+      "color": "Bright pink",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Pink embroidery, front mesh and bindings; red behind separate"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "00b272c73057b1198dd1948bed8c1d88f7d56856f97601b5181c998b8250ef79",
+      "git_blob": "e1c47be306f5a89dde845a67a5d98fa46427ad38",
+      "visual_status": "reviewed",
+      "color": "Salmon peach pink",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Salmon embroidery, mesh and bands; blue behind is unrelated"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "c0e51b8d04775d76cda2c723edaae33887aa6b33369165c14028d50bdd201b35",
+      "git_blob": "930684d8509de28094f83a08baa7cd42145f15e0",
+      "visual_status": "reviewed",
+      "color": "Red",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Red embroidery, mesh and bands; pink behind unrelated"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp",
+      "role": "main",
+      "dimensions": [
+        2200,
+        1012
+      ],
+      "sha256": "8a94699b19ffdbe85d8483ea2996b4bb44514c14641be8b2c3eb3cfa4957f1de",
+      "git_blob": "888d1bf0bf7e93b5306261b11ded5422b8f5ba1d",
+      "visual_status": "reviewed",
+      "color": "White",
+      "presentation": "Unfolded opposite-side structure",
+      "variant_details": "Silver-tone connector rings, paired round fine side bands; separate floral mesh triangle and opaque lower gusset vs ornate web panel"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+      "role": "main",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "2e4c8592be78eb7573e5bf6709c9fd2646cb7e5bca4e1aadf88f4334a62a5de3",
+      "git_blob": "c520e5dd706c25d439388d4bf2b842bc6a9c0d03",
+      "visual_status": "reviewed",
+      "color": "White",
+      "presentation": "Unfolded ornate-panel exterior",
+      "variant_details": "Silver-tone connector rings, paired round fine side bands; separate floral mesh triangle and opaque lower gusset vs ornate web panel"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/description.txt",
+      "sha256": "07e2f4b6c3c1b5357bf297fa4c56140d9baf5209e51a153037992b962895e714"
+    },
+    {
+      "path": "products/8ab992f1-3cf8-4863-a474-c03501d01120/updates.txt",
+      "sha256": "452f4d6e5f9f91c354ad82670b9b10229e75a44122f3c498d09648df6cea7651"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__6f3584f3-9827-4df6-ba9a-760c23b24722__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Royal blue; Matching blue embroidery, front mesh and bound lower section; pink behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__82701323-bde2-4cf0-9ede-0231b55a9e41__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Bright pink; Pink embroidery, front mesh and bindings; red behind separate",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__d9091259-7f3d-4b20-bbff-10dad0d002d5__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Salmon peach pink; Salmon embroidery, mesh and bands; blue behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__ec1f0b44-9a30-4c8f-8dca-8630ff924385__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Red; Red embroidery, mesh and bands; pink behind unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__1e78f03a-8cd6-460c-87f3-0879f2555db8__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "White; Silver-tone connector rings, paired round fine side bands; separate floral mesh triangle and opaque lower gusset vs ornate web panel",
+        "view": "Floral-mesh panel exterior; ornate panel behind",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ],
+        "view_check": "Front triangle now nearest camera; reverse web remains spatially behind and visible through sheer mesh; opaque lower gusset preserved."
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate floral-mesh front panel behind ornate open embroidered panel, bound lower section and paired side bands with two silver-tone ring connectors",
+        "ornament": "Concentric radial web, vertical linked oval center, top open-center flower/pointed leaves, ladder bands/triangular net, side scrolls and two lower flowers with leaf tails/pendant loop checked against crop",
+        "color": "White embroidery, mesh, binding and straps",
+        "visibility_scene": "One complete unfolded garment on abstract hollow white display in gray studio, no tags/text or other items",
+        "limitations": [
+          "Source lying flat; upright open-frame display separates original overlapping panels. Fine stitches visually checked, not pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+      "source_id": "c79f568e-1332-449c-a877-db233c001f1a",
+      "role": "main",
+      "color": "White",
+      "view": "Ornate-panel exterior; plain floral mesh opposite panel behind hollow frame",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203644_ca7e98b4.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "ebe9164f-1321-489d-8565-2f255e2630e5",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp"
+      ],
+      "time": "2026-12-09T19:36:55.034167+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "reference_derivative": {
+        "path": "/root/.hermes/profiles/lifestyle-image-studio/cache/scratch/8ab-web-detail.png",
+        "origin": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+        "crop": [
+          150,
+          930,
+          950,
+          1770
+        ]
+      },
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate floral-mesh front panel behind ornate open embroidered panel, bound lower section and paired side bands with two silver-tone ring connectors",
+        "ornament": "Concentric radial web, vertical linked oval center, top open-center flower/pointed leaves, ladder bands/triangular net, side scrolls and two lower flowers with leaf tails/pendant loop checked against crop",
+        "color": "White embroidery, mesh, binding and straps",
+        "visibility_scene": "One complete unfolded garment on abstract hollow white display in gray studio, no tags/text or other items",
+        "limitations": [
+          "Source lying flat; upright open-frame display separates original overlapping panels. Fine stitches visually checked, not pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp",
+      "source_id": "1e78f03a-8cd6-460c-87f3-0879f2555db8",
+      "role": "main",
+      "color": "White",
+      "view": "Floral-mesh panel exterior; ornate panel behind",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203823_9f647413.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "042d1839-6767-4097-a567-e784c240e040",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp"
+      ],
+      "time": "2026-12-09T19:39:08.845722+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__1e78f03a-8cd6-460c-87f3-0879f2555db8__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "White; Silver-tone connector rings, paired round fine side bands; separate floral mesh triangle and opaque lower gusset vs ornate web panel",
+        "view": "Floral-mesh panel exterior; ornate panel behind",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ],
+        "view_check": "Front triangle now nearest camera; reverse web remains spatially behind and visible through sheer mesh; opaque lower gusset preserved."
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp",
+      "source_id": "6f3584f3-9827-4df6-ba9a-760c23b24722",
+      "role": "color",
+      "color": "Royal blue",
+      "view": "Ornate-panel exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203821_de58404a.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "77964eef-b0e6-4a55-a129-5a9d5e4996bf",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp"
+      ],
+      "time": "2026-12-09T19:39:08.899925+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__6f3584f3-9827-4df6-ba9a-760c23b24722__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Royal blue; Matching blue embroidery, front mesh and bound lower section; pink behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp",
+      "source_id": "82701323-bde2-4cf0-9ede-0231b55a9e41",
+      "role": "color",
+      "color": "Bright pink",
+      "view": "Ornate-panel exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203819_a718ec69.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "8b96955f-d25d-4325-a867-4ba417587a3a",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp"
+      ],
+      "time": "2026-12-09T19:39:08.975039+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__82701323-bde2-4cf0-9ede-0231b55a9e41__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Bright pink; Pink embroidery, front mesh and bindings; red behind separate",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp",
+      "source_id": "d9091259-7f3d-4b20-bbff-10dad0d002d5",
+      "role": "color",
+      "color": "Salmon peach pink",
+      "view": "Ornate-panel exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203818_57da55c8.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "74d75132-361f-4b19-b581-d3b3707fde07",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp"
+      ],
+      "time": "2026-12-09T19:39:09.036546+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__d9091259-7f3d-4b20-bbff-10dad0d002d5__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Salmon peach pink; Salmon embroidery, mesh and bands; blue behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp",
+      "source_id": "ec1f0b44-9a30-4c8f-8dca-8630ff924385",
+      "role": "color",
+      "color": "Red",
+      "view": "Ornate-panel exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203850_369c7d48.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "de089e58-e8f3-41dc-9e5c-84c825d6edce",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+        "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp"
+      ],
+      "time": "2026-12-09T19:39:09.551377+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__ec1f0b44-9a30-4c8f-8dca-8630ff924385__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Red; Red embroidery, mesh and bands; pink behind unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "c2f52e0d2f9497f9e1d37b43d664dee859e46cad704295e3eddcf636c5c016ef",
+      "color": "White",
+      "view": "Ornate-panel exterior; plain floral mesh opposite panel behind hollow frame",
+      "request_id": "ebe9164f-1321-489d-8565-2f255e2630e5",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate floral-mesh front panel behind ornate open embroidered panel, bound lower section and paired side bands with two silver-tone ring connectors",
+        "ornament": "Concentric radial web, vertical linked oval center, top open-center flower/pointed leaves, ladder bands/triangular net, side scrolls and two lower flowers with leaf tails/pendant loop checked against crop",
+        "color": "White embroidery, mesh, binding and straps",
+        "visibility_scene": "One complete unfolded garment on abstract hollow white display in gray studio, no tags/text or other items",
+        "limitations": [
+          "Source lying flat; upright open-frame display separates original overlapping panels. Fine stitches visually checked, not pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__1e78f03a-8cd6-460c-87f3-0879f2555db8__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "f0a81a42950fa0fb01c4c912b21159eda565e814f5b47cae21b927fc26c96342",
+      "color": "White",
+      "view": "Floral-mesh panel exterior; ornate panel behind",
+      "request_id": "042d1839-6767-4097-a567-e784c240e040",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "White; Silver-tone connector rings, paired round fine side bands; separate floral mesh triangle and opaque lower gusset vs ornate web panel",
+        "view": "Floral-mesh panel exterior; ornate panel behind",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ],
+        "view_check": "Front triangle now nearest camera; reverse web remains spatially behind and visible through sheer mesh; opaque lower gusset preserved."
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__6f3584f3-9827-4df6-ba9a-760c23b24722__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "80eed592cef61840519ea8b22434f282aef8bc802947515953d0a0d65ab8270a",
+      "color": "Royal blue",
+      "view": "Ornate-panel exterior",
+      "request_id": "77964eef-b0e6-4a55-a129-5a9d5e4996bf",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Royal blue; Matching blue embroidery, front mesh and bound lower section; pink behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__82701323-bde2-4cf0-9ede-0231b55a9e41__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "b77b117447e16edb9854bd60e5eba31291893581a3c0cc020dfc0099a9572498",
+      "color": "Bright pink",
+      "view": "Ornate-panel exterior",
+      "request_id": "8b96955f-d25d-4325-a867-4ba417587a3a",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Bright pink; Pink embroidery, front mesh and bindings; red behind separate",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__d9091259-7f3d-4b20-bbff-10dad0d002d5__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "6f01d21aae14bceb263867fe5e6ac9785602dbeac145dd40ee9083b73e1993e1",
+      "color": "Salmon peach pink",
+      "view": "Ornate-panel exterior",
+      "request_id": "74d75132-361f-4b19-b581-d3b3707fde07",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Salmon peach pink; Salmon embroidery, mesh and bands; blue behind is unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp",
+      "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/color__ec1f0b44-9a30-4c8f-8dca-8630ff924385__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "74766239627a32843af9533aae4153642d67d08bd0b731ea49292820209a6ce8",
+      "color": "Red",
+      "view": "Ornate-panel exterior",
+      "request_id": "de089e58-e8f3-41dc-9e5c-84c825d6edce",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate mesh triangle/bound lower section versus ornate radial web panel, two silver-tone rings and paired round side bands",
+        "ornament": "Top flower/leaves, ladder bands/triangular net, linked center ovals/radial web, side curls, two lower flowers/leaves and elongated loop compared with own originals",
+        "variant": "Red; Red embroidery, mesh and bands; pink behind unrelated",
+        "view": "Ornate-panel exterior",
+        "visibility_scene": "One complete unfolded garment; same hollow white frame and gray studio. No tag/text or unrelated items",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 2,
+    "color_sources": 4,
+    "accounted_for_sources": 6,
+    "submitted_generation_attempts": 6,
+    "returned_image_files": 6,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 6,
+    "approved_main_images": 2,
+    "approved_color_images": 4,
+    "qa_failed_not_published": 0
+  },
+  "updated_at": "2026-12-09T19:39:52.755413+00:00",
+  "garment_spec": {
+    "piece_count": 1,
+    "category": "Embroidered web-panel thong",
+    "construction": "Separate floral-mesh triangular front with matching binding and opaque lower gusset; ornate open embroidered panel on opposite side; paired round narrow waist-side bands connect to front via small silver-tone rings",
+    "ornament": "Large radial concentric web with vertical embroidered center of joined small oval forms, top five-petal open-center flower flanked by pointed leaves, ladder-like top bands/side triangular fine-net corners and scallops, side scrolls, two lower small flowers with long paired leaves and pendant elongated loop",
+    "color": "All components same variant base color except silver rings; no contrasting garment behind copied",
+    "rear_front": "Verify separate real front and ornate reverse panels; do not sew ornament onto plain front or turn it into broad opaque panel"
+  },
+  "construction_references": [
+    "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+    "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial garment studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte gray",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Eye-level straight-on whole-garment catalog frame, source-supported view",
+    "subject_position": "Centered, full waist straps and lower edge within generous margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product-first retail",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Freestanding abstract matte-white non-anatomical OPEN-FRAME retail garment display; no human or sculpted anatomy. Supports the complete unfolded single garment while allowing front lace and rear applique to be distinguished.",
+  "camera_profile": {
+    "requested_aspect_ratio": "landscape",
+    "actual_dimensions": [
+      1536,
+      1024
+    ],
+    "note": "Requested landscape; all delivered views actual 1536x1024 pixels, complete garment without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/6f3584f3-9827-4df6-ba9a-760c23b24722.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Ornate-panel exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/82701323-bde2-4cf0-9ede-0231b55a9e41.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Ornate-panel exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/d9091259-7f3d-4b20-bbff-10dad0d002d5.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Ornate-panel exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/colors/ec1f0b44-9a30-4c8f-8dca-8630ff924385.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Ornate-panel exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/1e78f03a-8cd6-460c-87f3-0879f2555db8.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Floral-mesh panel exterior; ornate panel behind; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Ornate-panel exterior; plain floral mesh opposite panel behind hollow frame; upright stationary retail display; whole garment clear"
+    }
+  ],
+  "representative": {
+    "source": "products/8ab992f1-3cf8-4863-a474-c03501d01120/main/c79f568e-1332-449c-a877-db233c001f1a.webp",
+    "output": "products/8ab992f1-3cf8-4863-a474-c03501d01120/generated/main__c79f568e-1332-449c-a877-db233c001f1a__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "c2f52e0d2f9497f9e1d37b43d664dee859e46cad704295e3eddcf636c5c016ef",
+    "color": "White",
+    "view": "Ornate-panel exterior; plain floral mesh opposite panel behind hollow frame",
+    "request_id": "ebe9164f-1321-489d-8565-2f255e2630e5",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Separate floral-mesh front panel behind ornate open embroidered panel, bound lower section and paired side bands with two silver-tone ring connectors",
+      "ornament": "Concentric radial web, vertical linked oval center, top open-center flower/pointed leaves, ladder bands/triangular net, side scrolls and two lower flowers with leaf tails/pendant loop checked against crop",
+      "color": "White embroidery, mesh, binding and straps",
+      "visibility_scene": "One complete unfolded garment on abstract hollow white display in gray studio, no tags/text or other items",
+      "limitations": [
+        "Source lying flat; upright open-frame display separates original overlapping panels. Fine stitches visually checked, not pixel-identical registration."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved non-human retail display deliverable",
+  "final_reconciliation": {
+    "sources": 6,
+    "approved_outputs": 6,
+    "all_source_hashes_unchanged": true,
+    "every_source_mapped": true,
+    "same_product_reference_paths": true,
+    "all_images_directly_in_generated": true,
+    "scene_consistency": "PASS",
+    "all_individual_source_versions_rechecked": true,
+    "all_output_hashes_dimensions_rechecked": true
+  },
+  "original_model_worn_status": "NOT_FULFILLED_OWNER_REVISED_DELIVERABLE_TO_NON_HUMAN"
+}

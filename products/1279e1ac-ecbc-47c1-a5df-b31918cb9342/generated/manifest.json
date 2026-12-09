@@ -1,0 +1,781 @@
+{
+  "product_id": "1279e1ac-ecbc-47c1-a5df-b31918cb9342",
+  "product_name": "Thong Panty \u2014 floral embroidery and five beads",
+  "source_revision": "4abc3ca7c18667e694eaa226285f75b7173d3fb4",
+  "workflow": "AGENTS.md",
+  "status": "COMPLETE",
+  "catalog_mode": "non_human_mannequin",
+  "alternative_acceptance": "owner_explicitly_accepted_non_human_retail_display",
+  "preflight_decision": "ready_mannequin_catalog",
+  "owner_authorization": {
+    "time": "2026-12-09T19:12:25.262035+00:00",
+    "message": "Generate all 3 and publish \u2014 non-human retail display",
+    "generation_authorized": true,
+    "publication_authorized": true
+  },
+  "source_inventory": [
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "17ac402ec897091d009a3ab38b1d4d0a2e069a388e1e79a1d38ec00731b8a27d",
+      "git_blob": "9f91a1b76447f1507cf0fcac436dd5e0f86549e7",
+      "visual_status": "reviewed",
+      "color": "White",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Dark teal embroidered center dots and tiny tip detail; white straps/side flowers; red behind separate"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "94c079d9e40a629fc9ba91a2bd2d1b32731722c09027199440f9e9166dc2eebf",
+      "git_blob": "7b14d15399dfa3e99a6248583f2a94d8b4d0f3a8",
+      "visual_status": "reviewed",
+      "color": "Rose pink",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Cream center dots and pale tip; pink straps, blue behind separate"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "158f14cdc2b5cf819aeae197b28ad23df57dfb499364c8af02931d0ee31d0080",
+      "git_blob": "7bd4d069e3ca9bf12e54d8f26e7f696c61b62486",
+      "visual_status": "reviewed",
+      "color": "Royal blue",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "Pink center dots and pink tiny tip; blue straps, pink behind separate"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "cf777d5a19fa0fd3ef98e79343df797840fb618320ea7e83108bde39c284d14e",
+      "git_blob": "95b4b37715c25c8325e97611c4e3366c5ae62c79",
+      "visual_status": "reviewed",
+      "color": "Red",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "White center dots and pale tip; red straps; white behind separate"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp",
+      "role": "colors",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "d471edd2367909b999f5e4e2d1246fc10788c0d6fc6539e7c614d296654b9241",
+      "git_blob": "cde5cad4711cc64ae4e6353c2c05db20efd96b1f",
+      "visual_status": "reviewed",
+      "color": "Black",
+      "presentation": "Hanging overlapping unrelated garments",
+      "variant_details": "White center dots and white tiny tip; black straps; pink behind separate"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp",
+      "role": "main",
+      "dimensions": [
+        1012,
+        2200
+      ],
+      "sha256": "07dc99fac7cd6d191ccde17b880aeaddbd17031001a24fe38d4a582357b4e160",
+      "git_blob": "ca4c849d47580e73d98ce1d7f31ecd570e80f317",
+      "visual_status": "reviewed",
+      "color": "Rose pink",
+      "presentation": "Reverse assembly",
+      "variant_details": "Cream-white center dots; five white pearl-like beads; five pointed top petals, curved sides and elongated lower petals; paired narrow side straps with five-loop flower at each side"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+      "role": "main",
+      "dimensions": [
+        2200,
+        1012
+      ],
+      "sha256": "686f1ea77882a0751cfa3e5c734a11736f56a4177806e5b72e5bd91207e43bc0",
+      "git_blob": "8b3d68fe936191bed43d9769e3c76476cbf57c00",
+      "visual_status": "reviewed",
+      "color": "Rose pink",
+      "presentation": "Unfolded exterior",
+      "variant_details": "Cream-white center dots; five white pearl-like beads; five pointed top petals, curved sides and elongated lower petals; paired narrow side straps with five-loop flower at each side"
+    }
+  ],
+  "source_metadata": [
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/description.txt",
+      "sha256": "07e2f4b6c3c1b5357bf297fa4c56140d9baf5209e51a153037992b962895e714"
+    },
+    {
+      "path": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/updates.txt",
+      "sha256": "0d9773f6c58061c8529f2ef8224d1b8d9cfe9ff894eae52815efa169826244bf"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__0b20eef3-ce6e-49f2-a75a-e3021fb826c0__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "White; Dark teal embroidered center dots and tiny tip detail; white straps/side flowers; red behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__12e32780-0c97-42ed-9a16-e0975c6fbcc7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream center dots and pale tip; pink straps, blue behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__5b395091-21e0-4532-becb-cc3e78b10645__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Royal blue; Pink center dots and pink tiny tip; blue straps, pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__d02de394-5dc6-4c8b-9422-3e2ac377cf61__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Red; White center dots and pale tip; red straps; white behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__ef2344a5-6fd8-4011-be6a-c1fc01dd62a4__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Black; White center dots and white tiny tip; black straps; pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__ba91ccb0-4b41-4796-aedc-463d09e1b300__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream-white center dots; five white pearl-like beads; five pointed top petals, curved sides and elongated lower petals; paired narrow side straps with five-loop flower at each side",
+        "details": "Reverse stitching and band attachment faces shown; five bead backs visible, source-supported narrow assembly, no invented broad back.",
+        "view": "Reverse assembly",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals and curled lateral tips, elongated satin lower petals, paired bands, two five-loop side flowers and narrow lower connecting strap",
+        "details": "Nine cream center embroidery dots, tiny pale tip and exactly five white pearl-like beads compared to original closeup",
+        "color": "Rose pink visually matches source",
+        "visibility_scene": "Complete single garment upright on non-anatomical white open frame; gray commercial studio, no tags/text or other garments",
+        "limitations": [
+          "Visual material/color comparison, not calibrated stitch registration."
+        ]
+      }
+    }
+  ],
+  "generation_attempts": [
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+      "source_id": "e18eac19-9a51-4c9c-ba2e-5b0fafb719e7",
+      "role": "main",
+      "color": "Rose pink",
+      "view": "Front exterior complete open-frame display",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203136_179f9d08.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "264e224e-5be8-4cb4-84bf-4f440e86d295",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp"
+      ],
+      "time": "2026-12-09T19:32:11.946939+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "reference_derivative": {
+        "path": "/root/.hermes/profiles/lifestyle-image-studio/cache/scratch/1279-rotated-reference.png",
+        "origin": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+        "transform": "Rotate 90 degrees; no source modification"
+      },
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals and curled lateral tips, elongated satin lower petals, paired bands, two five-loop side flowers and narrow lower connecting strap",
+        "details": "Nine cream center embroidery dots, tiny pale tip and exactly five white pearl-like beads compared to original closeup",
+        "color": "Rose pink visually matches source",
+        "visibility_scene": "Complete single garment upright on non-anatomical white open frame; gray commercial studio, no tags/text or other garments",
+        "limitations": [
+          "Visual material/color comparison, not calibrated stitch registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp",
+      "source_id": "ba91ccb0-4b41-4796-aedc-463d09e1b300",
+      "role": "main",
+      "color": "Rose pink",
+      "view": "Reverse assembly",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203330_f8acd61b.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "e97037d4-5bdd-4812-8b02-f1972650fddb",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp"
+      ],
+      "time": "2026-12-09T19:34:12.238170+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__ba91ccb0-4b41-4796-aedc-463d09e1b300__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream-white center dots; five white pearl-like beads; five pointed top petals, curved sides and elongated lower petals; paired narrow side straps with five-loop flower at each side",
+        "details": "Reverse stitching and band attachment faces shown; five bead backs visible, source-supported narrow assembly, no invented broad back.",
+        "view": "Reverse assembly",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp",
+      "source_id": "0b20eef3-ce6e-49f2-a75a-e3021fb826c0",
+      "role": "color",
+      "color": "White",
+      "view": "Front exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203321_b1d809ff.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "90dddd67-bad7-47ad-a864-47cabff63b1a",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp"
+      ],
+      "time": "2026-12-09T19:34:12.778807+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__0b20eef3-ce6e-49f2-a75a-e3021fb826c0__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "White; Dark teal embroidered center dots and tiny tip detail; white straps/side flowers; red behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp",
+      "source_id": "12e32780-0c97-42ed-9a16-e0975c6fbcc7",
+      "role": "color",
+      "color": "Rose pink",
+      "view": "Front exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203325_3f5fa409.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "d646a3de-4505-4529-9a7f-459904a5657c",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp"
+      ],
+      "time": "2026-12-09T19:34:12.832042+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__12e32780-0c97-42ed-9a16-e0975c6fbcc7__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream center dots and pale tip; pink straps, blue behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp",
+      "source_id": "5b395091-21e0-4532-becb-cc3e78b10645",
+      "role": "color",
+      "color": "Royal blue",
+      "view": "Front exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203323_0ffc1250.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "86bca3ca-f0ea-45ff-87b0-991242414d91",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp"
+      ],
+      "time": "2026-12-09T19:34:12.961627+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__5b395091-21e0-4532-becb-cc3e78b10645__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Royal blue; Pink center dots and pink tiny tip; blue straps, pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp",
+      "source_id": "d02de394-5dc6-4c8b-9422-3e2ac377cf61",
+      "role": "color",
+      "color": "Red",
+      "view": "Front exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203341_228f745a.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "9b504e70-d95b-4ed6-91d8-c300b1fab623",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp"
+      ],
+      "time": "2026-12-09T19:34:13.648125+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__d02de394-5dc6-4c8b-9422-3e2ac377cf61__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Red; White center dots and pale tip; red straps; white behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp",
+      "source_id": "ef2344a5-6fd8-4011-be6a-c1fc01dd62a4",
+      "role": "color",
+      "color": "Black",
+      "view": "Front exterior",
+      "cache_path": "/root/.hermes/profiles/lifestyle-image-studio/cache/generated/images/openai_codex_gpt-image-2-medium_20261209_203354_e38e8bee.png",
+      "actual_dimensions": [
+        1536,
+        1024
+      ],
+      "request_id": "f05331d6-70a2-4fb5-8f5f-7b3a1e49ba1d",
+      "tool": "image_generate",
+      "model": "gpt-image-2-medium",
+      "mode": "non_human_mannequin",
+      "reference_paths": [
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+        "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp"
+      ],
+      "time": "2026-12-09T19:34:14.250186+00:00",
+      "result": "qa_passed_saved",
+      "retries": 0,
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__ef2344a5-6fd8-4011-be6a-c1fc01dd62a4__mannequin.png",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Black; White center dots and white tiny tip; black straps; pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "1832a65d41ef5d33ef5e78ebc01784cd7b0b8eaabf7257309a8999196babf8a9",
+      "color": "Rose pink",
+      "view": "Front exterior complete open-frame display",
+      "request_id": "264e224e-5be8-4cb4-84bf-4f440e86d295",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals and curled lateral tips, elongated satin lower petals, paired bands, two five-loop side flowers and narrow lower connecting strap",
+        "details": "Nine cream center embroidery dots, tiny pale tip and exactly five white pearl-like beads compared to original closeup",
+        "color": "Rose pink visually matches source",
+        "visibility_scene": "Complete single garment upright on non-anatomical white open frame; gray commercial studio, no tags/text or other garments",
+        "limitations": [
+          "Visual material/color comparison, not calibrated stitch registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__ba91ccb0-4b41-4796-aedc-463d09e1b300__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "085a6ed939f03a7e4a2fb6d5f9c65819a1e325bc28aa8b5ace9a9840eb654b46",
+      "color": "Rose pink",
+      "view": "Reverse assembly",
+      "request_id": "e97037d4-5bdd-4812-8b02-f1972650fddb",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream-white center dots; five white pearl-like beads; five pointed top petals, curved sides and elongated lower petals; paired narrow side straps with five-loop flower at each side",
+        "details": "Reverse stitching and band attachment faces shown; five bead backs visible, source-supported narrow assembly, no invented broad back.",
+        "view": "Reverse assembly",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__0b20eef3-ce6e-49f2-a75a-e3021fb826c0__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "e9aab8586f25a06ff6d81e78f61200a14c0f96211fa37f24807f3b858aed9d14",
+      "color": "White",
+      "view": "Front exterior",
+      "request_id": "90dddd67-bad7-47ad-a864-47cabff63b1a",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "White; Dark teal embroidered center dots and tiny tip detail; white straps/side flowers; red behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__12e32780-0c97-42ed-9a16-e0975c6fbcc7__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "4c7c00f94ecd46625b1aa0a2c31a2f041438afe744a06062caffd44f162e1960",
+      "color": "Rose pink",
+      "view": "Front exterior",
+      "request_id": "d646a3de-4505-4529-9a7f-459904a5657c",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Rose pink; Cream center dots and pale tip; pink straps, blue behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__5b395091-21e0-4532-becb-cc3e78b10645__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "edf2da178816b0c59ab6af82fecc9f32873be7768e324b09c8a3d2e773d60a04",
+      "color": "Royal blue",
+      "view": "Front exterior",
+      "request_id": "86bca3ca-f0ea-45ff-87b0-991242414d91",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Royal blue; Pink center dots and pink tiny tip; blue straps, pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__d02de394-5dc6-4c8b-9422-3e2ac377cf61__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "7593000a787eec8888e11ac404c59cfa5182bdea8206a9239fbebae3d7303d25",
+      "color": "Red",
+      "view": "Front exterior",
+      "request_id": "9b504e70-d95b-4ed6-91d8-c300b1fab623",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Red; White center dots and pale tip; red straps; white behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp",
+      "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/color__ef2344a5-6fd8-4011-be6a-c1fc01dd62a4__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "ac34159b7c63d5275853df2b113927fecff1977f96b031a193201b2c73433e17",
+      "color": "Black",
+      "view": "Front exterior",
+      "request_id": "f05331d6-70a2-4fb5-8f5f-7b3a1e49ba1d",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Five pointed open-net petals, two curled sides and elongated satin lower petals; paired side bands/two five-loop side flowers; five beads on lower narrow strap",
+        "variant": "Black; White center dots and white tiny tip; black straps; pink behind separate",
+        "details": "Compared current original for contrast dots/tip and white beads; no underlying garment colors transferred",
+        "view": "Front exterior",
+        "visibility_scene": "One complete unfolded garment on same open-frame gray retail studio; no tags/text or extra products",
+        "limitations": [
+          "Visual color and embroidery comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "moderation_failures": [],
+  "blockers": [],
+  "counts": {
+    "main_sources": 2,
+    "color_sources": 5,
+    "accounted_for_sources": 7,
+    "submitted_generation_attempts": 7,
+    "returned_image_files": 7,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 7,
+    "approved_main_images": 2,
+    "approved_color_images": 5,
+    "qa_failed_not_published": 0
+  },
+  "updated_at": "2026-12-09T19:34:49.159862+00:00",
+  "garment_spec": {
+    "piece_count": 1,
+    "category": "Embroidered strappy thong",
+    "front": "Standalone elongated tulip/lily embroidered front applique: five pointed net-filled upper petals, two curled sides, lower elongated satin-stitched petals and cream embroidered center dots; source geometry only",
+    "straps": "Paired fine side bands with small five-loop embroidered flower on each outer side and narrow rear band",
+    "lower_detail": "Five pearl-like white beads in a single short row on the lower connecting strap; do not extend into a full beaded strap",
+    "coverage": "Actual open strappy construction; no invented lace triangle/lining from other product"
+  },
+  "construction_references": [
+    "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+    "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp"
+  ],
+  "scene_profile": {
+    "location": "Neutral commercial garment studio",
+    "backdrop": "Pale warm-gray seamless",
+    "floor": "Matching matte gray",
+    "furniture": "None",
+    "lighting": "Diffuse neutral daylight from camera left",
+    "camera": "Eye-level straight-on whole-garment catalog frame, source-supported view",
+    "subject_position": "Centered, full waist straps and lower edge within generous margins",
+    "depth_of_field": "All garment details sharp",
+    "mood": "Ordinary product-first retail",
+    "status": "Locked from QA-passed representative"
+  },
+  "model_profile": "Freestanding abstract matte-white non-anatomical OPEN-FRAME retail garment display; no human or sculpted anatomy. Supports the complete unfolded single garment while allowing front lace and rear applique to be distinguished.",
+  "camera_profile": {
+    "requested_aspect_ratio": "landscape",
+    "actual_dimensions": [
+      1536,
+      1024
+    ],
+    "note": "Requested landscape; all delivered views actual 1536x1024 pixels, complete garment without stretching."
+  },
+  "pose_plan": [
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Reverse assembly; upright stationary retail display; whole garment clear"
+    },
+    {
+      "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+      "planned": "Upright stationary open-frame retail display; source-supported front or rear construction view, no human posing.",
+      "accepted": "Front exterior complete open-frame display; upright stationary retail display; whole garment clear"
+    }
+  ],
+  "representative": {
+    "source": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp",
+    "output": "products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/generated/main__e18eac19-9a51-4c9c-ba2e-5b0fafb719e7__mannequin.png",
+    "status": "ALTERNATIVE_MANNEQUIN",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "1832a65d41ef5d33ef5e78ebc01784cd7b0b8eaabf7257309a8999196babf8a9",
+    "color": "Rose pink",
+    "view": "Front exterior complete open-frame display",
+    "request_id": "264e224e-5be8-4cb4-84bf-4f440e86d295",
+    "qa": {
+      "decision": "PASS",
+      "construction": "Five pointed open-net petals and curled lateral tips, elongated satin lower petals, paired bands, two five-loop side flowers and narrow lower connecting strap",
+      "details": "Nine cream center embroidery dots, tiny pale tip and exactly five white pearl-like beads compared to original closeup",
+      "color": "Rose pink visually matches source",
+      "visibility_scene": "Complete single garment upright on non-anatomical white open frame; gray commercial studio, no tags/text or other garments",
+      "limitations": [
+        "Visual material/color comparison, not calibrated stitch registration."
+      ]
+    }
+  },
+  "completion_scope": "Owner-approved non-human retail display deliverable",
+  "final_reconciliation": {
+    "sources": 7,
+    "approved_outputs": 7,
+    "all_source_hashes_unchanged": true,
+    "every_source_mapped": true,
+    "same_product_reference_paths": true,
+    "all_images_directly_in_generated": true,
+    "scene_consistency": "PASS",
+    "all_individual_source_versions_rechecked": true,
+    "all_output_hashes_dimensions_rechecked": true
+  },
+  "original_model_worn_status": "NOT_FULFILLED_OWNER_REVISED_DELIVERABLE_TO_NON_HUMAN"
+}

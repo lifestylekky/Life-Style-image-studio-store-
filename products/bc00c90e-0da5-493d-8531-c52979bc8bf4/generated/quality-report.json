@@ -1,0 +1,287 @@
+{
+  "product_id": "bc00c90e-0da5-493d-8531-c52979bc8bf4",
+  "status": "COMPLETE",
+  "counts": {
+    "main_sources": 2,
+    "color_sources": 4,
+    "accounted_for_sources": 6,
+    "submitted_generation_attempts": 8,
+    "returned_image_files": 8,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 6,
+    "approved_main_images": 2,
+    "approved_color_images": 4,
+    "qa_failed_not_published": 2
+  },
+  "source_results": [
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/51b83d4e-bd17-4095-b260-d0185167ae05.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__51b83d4e-bd17-4095-b260-d0185167ae05__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Royal blue matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/909bc7ac-af08-47b7-b102-2b5306c0ddcb.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__909bc7ac-af08-47b7-b102-2b5306c0ddcb__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Black matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/de5683f8-424e-4856-b0a3-4b2220d20cf9.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__de5683f8-424e-4856-b0a3-4b2220d20cf9__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Coral red matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/f0553e9d-d900-4797-80a1-2c83939537f5.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__f0553e9d-d900-4797-80a1-2c83939537f5__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Light pink matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/main/85d855f5-37c3-4622-b193-a50239071281.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/main__85d855f5-37c3-4622-b193-a50239071281__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "One thong with separate front floral lace triangle, slim waist/side elastic, rear butterfly and flower linked to narrow rear strap; compared both original views",
+        "embroidery": "Corrected five crown loop-stems, openwork center, veined wing outlines and five-petal flower ring compared against original detail",
+        "fabric_color": "Fuchsia sheer floral lace with genuine open net; no opacity filler",
+        "visibility": "Whole garment including rear motif is distinguishable on open non-anatomical display; no folded final",
+        "scene": "Neutral gray studio, white abstract open frame; no anatomy, logos or tags",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not pixel-exact stitch registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/main/9facb1fd-b9be-4132-8499-cce5868e98d2.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/main__9facb1fd-b9be-4132-8499-cce5868e98d2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Bright fuchsia pink matched visually; incidental background garments excluded",
+        "view": "Rear-side construction view with rear strap nearest camera",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/main/85d855f5-37c3-4622-b193-a50239071281.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/main__85d855f5-37c3-4622-b193-a50239071281__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "cde1977944ec872def81b73163e0d8b55c64de86b627dea1fb53e3b75d45af8f",
+      "color": "Bright fuchsia pink",
+      "view": "Frontward exterior open-frame view; rear motif visible through hollow form",
+      "request_id": "e3ba9d4d-3147-4380-91a0-190cfa8e30b0",
+      "qa": {
+        "decision": "PASS",
+        "construction": "One thong with separate front floral lace triangle, slim waist/side elastic, rear butterfly and flower linked to narrow rear strap; compared both original views",
+        "embroidery": "Corrected five crown loop-stems, openwork center, veined wing outlines and five-petal flower ring compared against original detail",
+        "fabric_color": "Fuchsia sheer floral lace with genuine open net; no opacity filler",
+        "visibility": "Whole garment including rear motif is distinguishable on open non-anatomical display; no folded final",
+        "scene": "Neutral gray studio, white abstract open frame; no anatomy, logos or tags",
+        "limitations": [
+          "Source lighting varies; visual shade and embroidery comparison, not pixel-exact stitch registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/main/9facb1fd-b9be-4132-8499-cce5868e98d2.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/main__9facb1fd-b9be-4132-8499-cce5868e98d2__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "40eafc700137fb25d42904bf5662e397373174916fad1e61aea316f8b82402b3",
+      "color": "Bright fuchsia pink",
+      "view": "Rear-side construction view with rear strap nearest camera",
+      "request_id": "b3d44de2-9ef5-4f33-82c0-015888a420fd",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Bright fuchsia pink matched visually; incidental background garments excluded",
+        "view": "Rear-side construction view with rear strap nearest camera",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/51b83d4e-bd17-4095-b260-d0185167ae05.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__51b83d4e-bd17-4095-b260-d0185167ae05__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "04f33559405de444060fe96733306fc00b1573f03f47c44fd23029287c9b912a",
+      "color": "Royal blue",
+      "view": "Frontward exterior open-frame view",
+      "request_id": "a1e24994-4426-44df-acb5-d0c6ff08c6c2",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Royal blue matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/909bc7ac-af08-47b7-b102-2b5306c0ddcb.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__909bc7ac-af08-47b7-b102-2b5306c0ddcb__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "1d6a86298fcb8408567e895919dc24674642da56d6c72fce248c8bea3e43843e",
+      "color": "Black",
+      "view": "Frontward exterior open-frame view",
+      "request_id": "c73bd31d-24e9-4257-ba79-1e006ec73b52",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Black matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/de5683f8-424e-4856-b0a3-4b2220d20cf9.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__de5683f8-424e-4856-b0a3-4b2220d20cf9__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "8a15aaaa532c036fa622e04f84917b632d86d08642b09e49994b670c6f056f11",
+      "color": "Coral red",
+      "view": "Frontward exterior open-frame view",
+      "request_id": "d82f48ca-945a-496b-b591-72c500007488",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Coral red matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    },
+    {
+      "source": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/colors/f0553e9d-d900-4797-80a1-2c83939537f5.webp",
+      "output": "products/bc00c90e-0da5-493d-8531-c52979bc8bf4/generated/color__f0553e9d-d900-4797-80a1-2c83939537f5__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "67fd129942d1b1493f39dad47f199d0630cb52c6cefc6521d13361ac3b031d80",
+      "color": "Light pink",
+      "view": "Frontward exterior open-frame view",
+      "request_id": "6ce3ba42-4328-490c-9938-d826e593a40b",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Separate triangular sheer floral front and rear butterfly/flower/narrow strap compared to both original construction photos",
+        "embroidery": "Five crown loop-stems, center openwork, wing veins/eyelets and outlined flower checked against actual source",
+        "color": "Light pink matched visually; incidental background garments excluded",
+        "view": "Frontward exterior open-frame view",
+        "visibility": "One complete unfolded garment, all straps and lower edge within frame; no anatomical form",
+        "scene_consistency": "Same white open retail frame, gray studio and lighting",
+        "limitations": [
+          "Visual color and stitch-geometry comparison, not calibrated or pixel-identical registration."
+        ]
+      }
+    }
+  ],
+  "result": "All required source entries have QA-passed complete unfolded non-human catalog views.",
+  "completion_scope": "Owner-approved non-human retail display deliverable",
+  "source_review": "Every original visually reviewed and individual hashes verified.",
+  "scene_consistency": "PASS",
+  "final_reconciliation": {
+    "sources": 6,
+    "approved_outputs": 6,
+    "all_source_hashes_unchanged": true,
+    "every_source_mapped": true,
+    "same_product_reference_paths": true,
+    "all_images_directly_in_generated": true,
+    "scene_consistency": "PASS",
+    "all_individual_source_versions_rechecked": true,
+    "all_output_hashes_dimensions_rechecked": true
+  },
+  "original_model_worn_status": "NOT_FULFILLED_OWNER_REVISED_DELIVERABLE_TO_NON_HUMAN"
+}
