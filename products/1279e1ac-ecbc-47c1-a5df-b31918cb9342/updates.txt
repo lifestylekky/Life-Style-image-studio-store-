@@ -1,0 +1,8 @@
+Life Style product image uploads
+2026-12-09T15:16:19.589Z [ac86479e-32eb-469a-b20b-b89106e03f75] main | IMG_20261208_223128.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/ba91ccb0-4b41-4796-aedc-463d09e1b300.webp
+2026-12-09T15:16:19.589Z [c7541bcf-b7a3-439e-b665-ad233987294a] main | IMG_20261208_223056.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/main/e18eac19-9a51-4c9c-ba2e-5b0fafb719e7.webp
+2026-12-09T15:16:19.589Z [844128f4-1cf3-42ff-8f70-c759051325d3] color | IMG_20261208_223436.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/12e32780-0c97-42ed-9a16-e0975c6fbcc7.webp
+2026-12-09T15:16:19.589Z [9c50d05f-065c-4d5a-9011-5308d826891f] color | IMG_20261208_223426.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/5b395091-21e0-4532-becb-cc3e78b10645.webp
+2026-12-09T15:16:19.589Z [4a6be9a0-626d-446e-8ebd-c02f63a9f1f4] color | IMG_20261208_223311.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/0b20eef3-ce6e-49f2-a75a-e3021fb826c0.webp
+2026-12-09T15:16:19.589Z [b1ba0d18-afdd-4185-8aae-6a60929f2af5] color | IMG_20261208_223257.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/d02de394-5dc6-4c8b-9422-3e2ac377cf61.webp
+2026-12-09T15:16:19.589Z [34273867-5437-4e6e-9d0f-3408d56daa20] color | IMG_20261208_223217.jpg | github:products/1279e1ac-ecbc-47c1-a5df-b31918cb9342/colors/ef2344a5-6fd8-4011-be6a-c1fc01dd62a4.webp
