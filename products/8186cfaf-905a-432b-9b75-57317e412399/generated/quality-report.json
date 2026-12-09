@@ -1,0 +1,335 @@
+{
+  "product_id": "8186cfaf-905a-432b-9b75-57317e412399",
+  "status": "COMPLETE",
+  "source_review": "All 7 originals visually reviewed, including native-resolution textile crops.",
+  "counts": {
+    "main_sources": 1,
+    "color_sources": 6,
+    "accounted_for_sources": 7,
+    "submitted_generation_attempts": 8,
+    "returned_image_files": 8,
+    "moderated_requests": 0,
+    "approved_model_images": 0,
+    "approved_mannequin_alternatives": 7,
+    "approved_main_images": 1,
+    "approved_color_images": 6,
+    "qa_failed_not_published": 1
+  },
+  "source_results": [
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/034b23ff-4fdf-438d-9f57-4b00f9b8c21f.jpg",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__034b23ff-4fdf-438d-9f57-4b00f9b8c21f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale lilac compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/1f4cec73-a80f-4f59-a92c-b5e8ae30cdd8.jpg",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__1f4cec73-a80f-4f59-a92c-b5e8ae30cdd8__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale blush pink compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/5691bc98-9e68-4a7d-a940-20d61ba30d56.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__5691bc98-9e68-4a7d-a940-20d61ba30d56__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Light silver gray compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/84881d3e-5075-46b3-8353-4ea443baa388.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__84881d3e-5075-46b3-8353-4ea443baa388__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Warm peach cream compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/8c5fa083-8465-44da-99c9-aee1e099063c.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__8c5fa083-8465-44da-99c9-aee1e099063c__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale butter yellow compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/dc8e31e9-9e13-4d7a-bbf8-945ea47bfed9.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__dc8e31e9-9e13-4d7a-bbf8-945ea47bfed9__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Dusty rose taupe compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/main/3f98fae0-5011-4011-bd6f-4b3e61ab193b.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/main__3f98fae0-5011-4011-bd6f-4b3e61ab193b__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad continuous plain straps, bound scoop neck, soft cup zones, plain center and broad underband/top zigzag compared to same-product originals",
+        "texture": "Corrected plain straps; fine self-color loop-chain knit confined to cup zones, not contrast print",
+        "color": "Neutral beige visually matched to main reference",
+        "visibility": "Both complete straps, neckline, sides and whole underband visible",
+        "presentation": "Ordinary non-human white torso in warm-gray commercial studio",
+        "limitations": [
+          "Visual color comparison, not calibrated; knit registration not pixel-identical certification."
+        ]
+      }
+    }
+  ],
+  "approved_outputs": [
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/main/3f98fae0-5011-4011-bd6f-4b3e61ab193b.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/main__3f98fae0-5011-4011-bd6f-4b3e61ab193b__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "b03e2a854d0dc55f5bfa3eb476e06b82f239d2f240ca30d4a6e5e90adf7b5d34",
+      "variant_color": "Neutral beige",
+      "request_id": "04f540a6-ed87-4b63-a009-aa90b1ed3208",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad continuous plain straps, bound scoop neck, soft cup zones, plain center and broad underband/top zigzag compared to same-product originals",
+        "texture": "Corrected plain straps; fine self-color loop-chain knit confined to cup zones, not contrast print",
+        "color": "Neutral beige visually matched to main reference",
+        "visibility": "Both complete straps, neckline, sides and whole underband visible",
+        "presentation": "Ordinary non-human white torso in warm-gray commercial studio",
+        "limitations": [
+          "Visual color comparison, not calibrated; knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/034b23ff-4fdf-438d-9f57-4b00f9b8c21f.jpg",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__034b23ff-4fdf-438d-9f57-4b00f9b8c21f__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "522947be341f7125139e42651ac84008c028d29034fc746df77b1e813fc0c766",
+      "variant_color": "Pale lilac",
+      "request_id": "c3714c20-fb1c-429f-a59f-12b64939f197",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale lilac compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/1f4cec73-a80f-4f59-a92c-b5e8ae30cdd8.jpg",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__1f4cec73-a80f-4f59-a92c-b5e8ae30cdd8__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "906a50c83ec580f15558d5611f293498cf23836acdd338d8007c7ff20dba3f71",
+      "variant_color": "Pale blush pink",
+      "request_id": "4ade0e0f-15c7-41cc-a922-b24396354455",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale blush pink compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/5691bc98-9e68-4a7d-a940-20d61ba30d56.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__5691bc98-9e68-4a7d-a940-20d61ba30d56__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "f67a5cf3a6822bdbf27ef308c2d5f6ecf8f97e5fb66b859545e79ed040c0d692",
+      "variant_color": "Light silver gray",
+      "request_id": "138e8482-fe3e-4438-bab7-c06b7b58fa9d",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Light silver gray compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/84881d3e-5075-46b3-8353-4ea443baa388.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__84881d3e-5075-46b3-8353-4ea443baa388__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "f0e53507f75596729ef51a0e4ee447325163999410f1323b92009d2ffd8abc41",
+      "variant_color": "Warm peach cream",
+      "request_id": "36adb44f-49aa-4acc-bdb4-0fb46c8a8b57",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Warm peach cream compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/8c5fa083-8465-44da-99c9-aee1e099063c.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__8c5fa083-8465-44da-99c9-aee1e099063c__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "8d338566c58d1057c8c5d9ce1df2137520edfa95818091bfea96bdc5a45f5820",
+      "variant_color": "Pale butter yellow",
+      "request_id": "014c914b-ff40-4857-9456-3a5d03e29839",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Pale butter yellow compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    },
+    {
+      "source": "products/8186cfaf-905a-432b-9b75-57317e412399/colors/dc8e31e9-9e13-4d7a-bbf8-945ea47bfed9.webp",
+      "output": "products/8186cfaf-905a-432b-9b75-57317e412399/generated/color__dc8e31e9-9e13-4d7a-bbf8-945ea47bfed9__mannequin.png",
+      "status": "ALTERNATIVE_MANNEQUIN",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "sha256": "bac0bc785a167de28970de7b4abb941d8181c011030ffa0bf18e30d3c0b45d87",
+      "variant_color": "Dusty rose taupe",
+      "request_id": "fae95ff2-9094-471b-aa60-1d283fb80202",
+      "qa": {
+        "decision": "PASS",
+        "construction": "Broad plain nonadjustable straps, bound U-neck, soft cup zones and broad plain underband/top zigzag compared to original",
+        "texture": "Subtle self-color vertical loop knit remains cup-only; no pattern transferred to straps or band",
+        "color": "Dusty rose taupe compared visually with its own source, not a different beige/yellow entry",
+        "visibility": "Both complete straps, neckline, sides and whole band within frame",
+        "scene_consistency": "Same white non-human torso, warm-gray studio, camera/light and scale",
+        "added_items": "None; no logos, bows, adjusters or closures invented",
+        "limitations": [
+          "Source lighting varies; visual shade comparison, not calibrated.",
+          "Knit registration not pixel-identical certification."
+        ]
+      }
+    }
+  ],
+  "result": "All 7 originals have QA-passed complete unfolded mannequin images. One trial rejected for incorrect strap knit placement and corrected before color batch.",
+  "completion_scope": "Owner-approved delegated non-human mannequin catalog deliverable",
+  "scene_consistency": "PASS",
+  "final_reconciliation": {
+    "sources": 7,
+    "approved_outputs": 7,
+    "all_sources_unchanged": true,
+    "every_source_mapped": true,
+    "same_product_reference_paths": true,
+    "all_images_directly_in_generated": true,
+    "scene_consistency": "PASS",
+    "dimensions": [
+      1312,
+      1199
+    ]
+  }
+}
